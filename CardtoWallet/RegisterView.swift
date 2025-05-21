@@ -14,53 +14,55 @@ struct RegisterView: View {
     @State private var pkpassURL: URL?
 
     var body: some View {
-        Form {
-            Section(header: Text("Member Information")) {
-                TextField("사용자명", text: $name)
-                TextField("멤버십 번호", text: $membershipNumber)
-                Toggle("만료일 없음", isOn: $noExpiration)
-                if !noExpiration {
-                    DatePicker("만료일", selection: $expirationDate, displayedComponents: [.date])
+        NavigationStack {
+            Form {
+                Section(header: Text("Member Information")) {
+                    TextField("사용자명", text: $name)
+                    TextField("멤버십 번호", text: $membershipNumber)
+                    Toggle("만료일 없음", isOn: $noExpiration)
+                    if !noExpiration {
+                        DatePicker("만료일", selection: $expirationDate, displayedComponents: [.date])
+                    }
                 }
-            }
-            Button(action: {
-                generatePass()
-            }) {
-                Text("Add to Apple Wallet")
-                    .frame(maxWidth: .infinity)
-                    .padding()
-                    .background(Color.black)
-                    .foregroundColor(.white)
-                    .cornerRadius(8)
-            }
-            .disabled(name.isEmpty || membershipNumber.isEmpty || brandName.isEmpty)
-        }
-        .sheet(isPresented: $showingPass) {
-            if let passData = passData {
-                PassAddWrapper(passData: passData)
-            }
-        }
-        .sheet(isPresented: $showingShareSheet) {
-            if let url = pkpassURL {
-                ShareSheet(activityItems: [url])
-            }
-        }
-        .toolbar {
-            ToolbarItem(placement: .navigationBarLeading) {
                 Button(action: {
-                    dismiss()
+                    generatePass()
                 }) {
-                    Image(systemName: "chevron.left")
+                    Text("Add to Apple Wallet")
+                        .frame(maxWidth: .infinity)
+                        .padding()
+                        .background(Color.black)
+                        .foregroundColor(.white)
+                        .cornerRadius(8)
+                }
+                .disabled(name.isEmpty || membershipNumber.isEmpty || brandName.isEmpty)
+            }
+            .navigationBarTitle(brandName, displayMode: .inline)
+            .sheet(isPresented: $showingPass) {
+                if let passData = passData {
+                    PassAddWrapper(passData: passData)
                 }
             }
-            ToolbarItem(placement: .principal) {
-                Text(brandName)
-                    .font(.headline)
+            .sheet(isPresented: $showingShareSheet) {
+                if let url = pkpassURL {
+                    ShareSheet(activityItems: [url])
+                }
             }
+            .toolbar {
+                ToolbarItem(placement: .navigationBarLeading) {
+                    Button(action: {
+                        dismiss()
+                    }) {
+                        Image(systemName: "chevron.left")
+                    }
+                }
+                ToolbarItem(placement: .principal) {
+                    Text(brandName)
+                        .font(.headline)
+                }
+            }
+            .navigationBarTitleDisplayMode(.inline)
         }
-        .navigationBarTitleDisplayMode(.inline)
     }
-
     func generatePass() {
         print("[DEBUG] generatePass() called")
         guard let url = URL(string: "https://cardtowallet-server.onrender.com/generate-pass") else { return }
