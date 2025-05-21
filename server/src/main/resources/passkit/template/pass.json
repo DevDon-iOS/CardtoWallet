@@ -1,0 +1,26 @@
+{
+    "formatVersion": 1,
+    "passTypeIdentifier": "pass.com.DonLee.CardtoWallet",
+    "serialNumber": "1234567890",
+    "teamIdentifier": "2W9KP2B6Y9",
+    "organizationName": "Test User",
+    "description": "Test User's Membership Card",
+    "logoText": "스타벅스",
+    "backgroundColor": "rgb(0,100,0)",
+    "foregroundColor": "rgb(255,255,255)",
+    "generic": {
+        "primaryFields": [
+            {
+                "key": "member",
+                "label": "회원 이름",
+                "value": "홍길동"
+            },
+            {
+                "key": "number",
+                "label": "멤버십 번호",
+                "value": "1234567890"
+            }
+        ]
+    },
+    "expirationDate": "2025-12-31"
+}
