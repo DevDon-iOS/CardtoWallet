@@ -7,8 +7,6 @@ struct RegisterView: View {
     @State private var name: String = ""
     @State private var membershipNumber: String = ""
     @State private var expirationDate: Date = Date()
-    @State private var showingPass = false
-    @State private var passData: Data?
     @State private var noExpiration: Bool = false
     @State private var showingShareSheet = false
     @State private var pkpassURL: URL?
@@ -37,11 +35,6 @@ struct RegisterView: View {
                 .disabled(name.isEmpty || membershipNumber.isEmpty || brandName.isEmpty)
             }
             .navigationBarTitle(brandName, displayMode: .inline)
-            .sheet(isPresented: $showingPass) {
-                if let passData = passData {
-                    PassAddWrapper(passData: passData)
-                }
-            }
             .sheet(isPresented: $showingShareSheet) {
                 if let url = pkpassURL {
                     ShareSheet(activityItems: [url])
@@ -97,15 +90,21 @@ struct RegisterView: View {
             DispatchQueue.main.async {
                 print("[DEBUG] Received data size: \(data.count) bytes")
                 if !data.isEmpty {
-                    print("[DEBUG] Pass data received, preparing to show sheet")
+                    print("[DEBUG] Pass data received, presenting wallet UI")
                     let fileURL = FileManager.default.temporaryDirectory.appendingPathComponent("membership.pkpass")
                     do {
                         try data.write(to: fileURL)
                         self.pkpassURL = fileURL
-                        self.passData = data
-                        self.showingPass = true
+
+                        let passData = try Data(contentsOf: fileURL)
+                        let pass = try PKPass(data: passData)
+                        if let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
+                           let rootVC = scene.windows.first?.rootViewController {
+                            let vc = PKAddPassesViewController(pass: pass)
+                            rootVC.present(vc!, animated: true)
+                        }
                     } catch {
-                        print("[ERROR] Failed to write .pkpass to temp dir: \(error)")
+                        print("[ERROR] Failed to write or present .pkpass: \(error)")
                     }
                 } else {
                     print("[DEBUG] Received empty data, not showing sheet")
@@ -113,31 +112,6 @@ struct RegisterView: View {
             }
         }.resume()
     }
-}
-
-struct PassAddWrapper: UIViewControllerRepresentable {
-    let passData: Data
-    var fallbackAction: (() -> Void)? = nil
-
-    func makeUIViewController(context: Context) -> UIViewController {
-        do {
-            let pass = try PKPass(data: passData)
-            let controller = PKAddPassesViewController(pass: pass)!
-            return controller
-        } catch {
-            let alert = UIAlertController(title: "Error", message: "Invalid pass data", preferredStyle: .alert)
-            alert.addAction(UIAlertAction(title: "OK", style: .default))
-            let fallbackVC = UIViewController()
-            fallbackVC.view.backgroundColor = .white
-            DispatchQueue.main.async {
-                fallbackVC.present(alert, animated: true)
-                fallbackAction?()
-            }
-            return fallbackVC
-        }
-    }
-
-    func updateUIViewController(_ uiViewController: UIViewController, context: Context) {}
 }
 
 struct ShareSheet: UIViewControllerRepresentable {
