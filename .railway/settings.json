@@ -1,0 +1,7 @@
+{
+  "services": {
+    "default": {
+      "rootDirectory": "server"
+    }
+  }
+}
