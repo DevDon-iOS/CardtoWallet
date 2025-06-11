@@ -29,11 +29,11 @@ struct ContentView: View {
                         }),
                         icon: "emart_logo"
                     )
-                    MembershipCardView(name: "Starbucks", color: .init(red: 1/255, green: 113/255, blue: 67/255), icon: "starbucks_logo")
-                    MembershipCardView(name: "KT", color: .init(red: 33/255, green: 33/255, blue: 33/255), icon: "kt_logo")
-                    MembershipCardView(name: "L.Point", color: .init(red: 3/255, green: 154/255, blue: 255/255), icon: "l.point_logo")
-                    MembershipCardView(name: "CU", color: .init(red: 101/255, green: 45/255, blue: 141/255), icon: "cu_logo")
-                    MembershipCardView(name: "Emart", color: .init(red: 253/255, green: 180/255, blue: 23/255), icon: "emart_logo")
+                    MembershipCardView(name: "Starbucks", color: .init(red: 1/255, green: 113/255, blue: 67/255), icon: "starbucks_mainlogo")
+                    MembershipCardView(name: "KT", color: .init(red: 33/255, green: 33/255, blue: 33/255), icon: "kt_mainlogo")
+                    MembershipCardView(name: "L.Point", color: .init(red: 3/255, green: 154/255, blue: 255/255), icon: "l.point_mainlogo")
+                    MembershipCardView(name: "CU", color: .init(red: 101/255, green: 45/255, blue: 141/255), icon: "cu_mainlogo")
+                    MembershipCardView(name: "Emart", color: .init(red: 253/255, green: 180/255, blue: 23/255), icon: "emart_mainlogo")
                     
                 }
                 .padding()

@@ -1,5 +1,7 @@
 import SwiftUI
 import PassKit
+import CryptoKit
+import ZIPFoundation
 
 struct RegisterView: View {
     let brandName: String
@@ -41,13 +43,6 @@ struct RegisterView: View {
                 }
             }
             .toolbar {
-                ToolbarItem(placement: .navigationBarLeading) {
-                    Button(action: {
-                        dismiss()
-                    }) {
-                        Image(systemName: "chevron.left")
-                    }
-                }
                 ToolbarItem(placement: .principal) {
                     Text(brandName)
                         .font(.headline)
@@ -57,60 +52,37 @@ struct RegisterView: View {
         }
     }
     func generatePass() {
-        print("[DEBUG] generatePass() called")
-        guard let url = URL(string: "https://cardtowallet-server.onrender.com/generate-pass") else { return }
-        print("[DEBUG] URL 생성 성공: \(url)")
+        let builder = PKPassZipBuilder()
+        let data = PKPassZipBuilder.PKPassData(
+            serialNumber: UUID().uuidString,
+            name: name,
+            balance: membershipNumber,
+            organizationName: brandName,
+            backgroundColor: "rgb(0, 0, 0)",
+            logoText: brandName,
+            brandKey: brandName.lowercased()
+        )
 
-        var request = URLRequest(url: url)
-        request.httpMethod = "POST"
-        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
-
-        let dateFormatter = ISO8601DateFormatter()
-        let expirationDateStr = noExpiration ? nil : dateFormatter.string(from: expirationDate)
-
-        let body: [String: Any?] = [
-            "name": name,
-            "membership_number": membershipNumber,
-            "brand_name": brandName,
-            "expiration_date": expirationDateStr
-        ]
-
-        request.httpBody = try? JSONSerialization.data(withJSONObject: body)
-        print("[DEBUG] Request Body: \(body)")
-
-        URLSession.shared.dataTask(with: request) { data, response, error in
-            if let error = error {
-                print("[ERROR] URLSession error: \(error.localizedDescription)")
-            }
-            if let httpResponse = response as? HTTPURLResponse {
-                print("[DEBUG] HTTP Status: \(httpResponse.statusCode)")
-            }
-            guard let data = data else { return }
-
-            DispatchQueue.main.async {
-                print("[DEBUG] Received data size: \(data.count) bytes")
-                if !data.isEmpty {
-                    print("[DEBUG] Pass data received, presenting wallet UI")
-                    let fileURL = FileManager.default.temporaryDirectory.appendingPathComponent("membership.pkpass")
+        builder.buildPass(with: data) { result in
+            switch result {
+            case .success(let pkpassURL):
+                DispatchQueue.main.async {
+                    self.pkpassURL = pkpassURL
                     do {
-                        try data.write(to: fileURL)
-                        self.pkpassURL = fileURL
-
-                        let passData = try Data(contentsOf: fileURL)
-                        let pass = try PKPass(data: passData)
+                        let pass = try PKPass(data: Data(contentsOf: pkpassURL))
                         if let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
-                           let rootVC = scene.windows.first?.rootViewController {
-                            let vc = PKAddPassesViewController(pass: pass)
-                            rootVC.present(vc!, animated: true)
+                           let rootVC = scene.windows.first?.rootViewController,
+                           let vc = PKAddPassesViewController(pass: pass) {
+                            rootVC.present(vc, animated: true)
                         }
                     } catch {
-                        print("[ERROR] Failed to write or present .pkpass: \(error)")
+                        print("[ERROR] PKPass 로드 실패: \(error)")
                     }
-                } else {
-                    print("[DEBUG] Received empty data, not showing sheet")
                 }
+            case .failure(let error):
+                print("[ERROR] 패스 생성 실패: \(error)")
             }
-        }.resume()
+        }
     }
 }
 

@@ -76,9 +76,11 @@ class CustomCardController {
             // 4. pass.json 수정
             Path passJsonPath = workingDir.resolve("pass.json");
             String originalJson = Files.readString(passJsonPath);
+            // 멤버십 번호 4자리씩 하이픈으로 포맷팅
+            String formattedUsername = username.replaceAll("(.{4})(?!$)", "$1-");
             String updatedJson = originalJson
                     .replace("{{brand}}", brand)
-                    .replace("{{username}}", username);
+                    .replace("{{username}}", formattedUsername);
             Files.writeString(passJsonPath, updatedJson, StandardOpenOption.TRUNCATE_EXISTING);
 
             // manifest.json 생성

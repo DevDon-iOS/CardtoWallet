@@ -29,13 +29,6 @@ struct SettingView: View {
             }
             .navigationBarTitle("설정", displayMode: .inline)
             .toolbar {
-                ToolbarItem(placement: .navigationBarLeading) {
-                    Button(action: {
-                        dismiss()
-                    }) {
-                        Image(systemName: "chevron.left")
-                    }
-                }
             }
         }
     }
