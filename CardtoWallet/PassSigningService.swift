@@ -10,7 +10,7 @@ import Foundation
 final class PassSigningService: @unchecked Sendable {
     static let shared = PassSigningService()
     
-    private let serverURL = URL(string: "https://your-railway-app.up.railway.app/api/sign")! // 실제 주소로 교체 필요
+    private let serverURL = URL(string: "https:cardtowallet-production-4471.up.railway.app/api/sign")! // 실제 주소로 교체 필요
 
     private init() {}
 
