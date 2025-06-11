@@ -1,4 +1,4 @@
-package com.example.cardtowallet.controller;
+package com.cardtowallet.server;
 
 import org.springframework.http.HttpHeaders;
 import org.springframework.http.MediaType;
