@@ -28,10 +28,12 @@ struct PKPassZipBuilder {
 
             do {
                 try fileManager.createDirectory(at: tempDir, withIntermediateDirectories: true)
+                print("✅ Temp directory created at: \(tempDir.path)")
 
                 // 1. pass.json 생성
                 let pass = try self.makePassJSON(from: data)
                 try pass.write(to: tempDir.appendingPathComponent("pass.json"))
+                print("✅ pass.json written at: \(tempDir.appendingPathComponent("pass.json").path)")
 
                 // 2. 이미지 복사
                 let iconName = "\(data.brandKey.lowercased())_icon"
@@ -43,21 +45,26 @@ struct PKPassZipBuilder {
                       let logoData = logoImage.pngData() else {
                     throw NSError(domain: "PKPassZipBuilder", code: 404, userInfo: [NSLocalizedDescriptionKey: "이미지 리소스를 찾을 수 없습니다."])
                 }
+                print("✅ Images loaded and converted: \(iconName), \(logoName)")
 
                 let iconPath = tempDir.appendingPathComponent("icon.png")
                 let logoPath = tempDir.appendingPathComponent("logo.png")
                 try iconData.write(to: iconPath)
                 try logoData.write(to: logoPath)
+                print("✅ icon.png and logo.png written")
 
                 // 3. manifest.json 생성
                 let manifest = try self.generateManifest(for: tempDir)
                 let manifestData = try JSONSerialization.data(withJSONObject: manifest, options: .prettyPrinted)
                 try manifestData.write(to: tempDir.appendingPathComponent("manifest.json"))
+                print("✅ manifest.json created at: \(tempDir.appendingPathComponent("manifest.json").path)")
 
                 // 4. 서버에 서명 요청
+                print("📨 Sending manifest data to signature service...")
                 PassSigningService.shared.requestSignature(for: manifestData) { result in
                     switch result {
                     case .success(let signature):
+                        print("✅ Received signature, writing to file...")
                         do {
                             // 5. signature 저장
                             try signature.write(to: tempDir.appendingPathComponent("signature"))
@@ -75,6 +82,7 @@ struct PKPassZipBuilder {
                             }
                         }
                     case .failure(let error):
+                        print("❌ Failed to get signature: \(error.localizedDescription)")
                         DispatchQueue.main.async {
                             completion(.failure(error))
                         }
@@ -82,6 +90,7 @@ struct PKPassZipBuilder {
                 }
 
             } catch {
+                print("❌ Error during pass build: \(error.localizedDescription)")
                 DispatchQueue.main.async {
                     completion(.failure(error))
                 }

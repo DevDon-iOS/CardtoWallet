@@ -52,6 +52,7 @@ struct RegisterView: View {
         }
     }
     func generatePass() {
+        print("🟢 [iOS] generatePass() 시작")
         let builder = PKPassZipBuilder()
         let data = PKPassZipBuilder.PKPassData(
             serialNumber: UUID().uuidString,
@@ -62,10 +63,13 @@ struct RegisterView: View {
             logoText: brandName,
             brandKey: brandName.lowercased()
         )
+        print("🟢 [iOS] 데이터 준비 완료: \(data)")
 
         builder.buildPass(with: data) { result in
+            print("🟢 [iOS] builder.buildPass 시작")
             switch result {
             case .success(let pkpassURL):
+                print("🟢 [iOS] buildPass 성공. 파일 경로: \(pkpassURL)")
                 DispatchQueue.main.async {
                     self.pkpassURL = pkpassURL
                     do {
@@ -80,7 +84,7 @@ struct RegisterView: View {
                     }
                 }
             case .failure(let error):
-                print("[ERROR] 패스 생성 실패: \(error)")
+                print("🔴 [iOS] buildPass 실패: \(error)")
             }
         }
     }

@@ -18,6 +18,8 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
@@ -30,6 +32,45 @@ public class CardtoWalletServerApplication {
 	}
 
 }
+
+    @PostMapping("/api/sign")
+    public ResponseEntity<byte[]> signManifest(@RequestBody byte[] manifestData) {
+        System.out.println("🟢 [Server] /api/sign called");
+        try {
+            // 1. 임시 디렉토리 생성
+            Path tempDir = Files.createTempDirectory("signing");
+            Path manifestPath = tempDir.resolve("manifest.json");
+            Path signaturePath = tempDir.resolve("signature");
+
+            // 2. manifest.json 저장
+            Files.write(manifestPath, manifestData);
+            System.out.println("✅ [Server] manifest.json saved at: " + manifestPath.toString());
+
+            // 3. OpenSSL로 서명
+            Path keyPath = Paths.get("src/main/resources/certs/key.pem").toAbsolutePath();
+            ProcessBuilder pb = new ProcessBuilder(
+                "openssl", "dgst", "-sha1", "-binary", "-sign", keyPath.toString(), "-out", signaturePath.toString(), manifestPath.toString()
+            );
+            pb.inheritIO();
+            Process process = pb.start();
+            int exitCode = process.waitFor();
+            if (exitCode != 0) {
+                System.err.println("❌ [Server] OpenSSL 서명 실패");
+                return ResponseEntity.internalServerError().body(null);
+            }
+
+            // 4. 서명 결과 반환
+            byte[] signatureBytes = Files.readAllBytes(signaturePath);
+            System.out.println("✅ [Server] Signature created successfully");
+            return ResponseEntity.ok()
+                    .header(HttpHeaders.CONTENT_TYPE, "application/octet-stream")
+                    .body(signatureBytes);
+
+        } catch (Exception e) {
+            System.err.println("❌ [Server] Error in /api/sign: " + e.getMessage());
+            return ResponseEntity.internalServerError().body(null);
+        }
+    }
 
 @RestController
 class CustomCardController {

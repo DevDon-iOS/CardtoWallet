@@ -4,14 +4,18 @@ import org.springframework.http.HttpHeaders;
 import org.springframework.http.MediaType;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
+import java.util.logging.Logger;
 
 @RestController
 @RequestMapping("/api")
 public class PassSigningController {
 
+    private static final Logger logger = Logger.getLogger(PassSigningController.class.getName());
+
     @PostMapping("/sign")
     public ResponseEntity<byte[]> signManifest(@RequestBody byte[] manifest) {
-        // OpenSSL을 통한 실제 서명 로직
+        logger.info("Received manifest for signing. Size: " + manifest.length + " bytes");
+
         byte[] signature;
         try {
             ProcessBuilder pb = new ProcessBuilder(
@@ -22,25 +26,28 @@ public class PassSigningController {
                 "-outform", "DER"
             );
 
+            logger.info("Starting OpenSSL signing process");
             Process process = pb.start();
 
-            // manifest.json -> openssl stdin
             try (var os = process.getOutputStream()) {
                 os.write(manifest);
                 os.flush();
+                logger.info("Manifest successfully written to OpenSSL stdin");
             }
 
-            // openssl stdout -> signature
             try (var is = process.getInputStream()) {
                 signature = is.readAllBytes();
+                logger.info("Signature successfully read from OpenSSL stdout. Size: " + signature.length + " bytes");
             }
 
             int exitCode = process.waitFor();
+            logger.info("OpenSSL process exited with code: " + exitCode);
             if (exitCode != 0) {
                 throw new RuntimeException("OpenSSL process failed with code " + exitCode);
             }
 
         } catch (Exception e) {
+            logger.severe("Signature generation failed: " + e.getMessage());
             throw new RuntimeException("Signature generation failed", e);
         }
 
