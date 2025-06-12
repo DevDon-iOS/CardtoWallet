@@ -14,16 +14,16 @@ public class PassSigningController {
 
     @PostMapping("/sign")
     public ResponseEntity<byte[]> signManifest(@RequestBody byte[] manifest) {
-        logger.info("Received manifest for signing. Size: " + manifest.length + " bytes");
+        logger.info("🟢 [Server] signManifest() called. Received manifest size: " + manifest.length + " bytes");
 
         byte[] signature;
         try {
             ProcessBuilder pb = new ProcessBuilder(
-                "openssl", "smime", "-binary", "-sign",
-                "-signer", "src/main/resources/certs/pass_certificate.pem",
-                "-inkey", "src/main/resources/certs/key.pem",
-                "-certfile", "src/main/resources/certs/apple_WWDR.pem",
-                "-outform", "DER"
+                    "openssl", "smime", "-binary", "-sign",
+                    "-signer", "src/main/resources/certs/pass_certificate.pem",
+                    "-inkey", "src/main/resources/certs/key.pem",
+                    "-certfile", "src/main/resources/certs/apple_WWDR.pem",
+                    "-outform", "DER"
             );
 
             logger.info("Starting OpenSSL signing process");
@@ -44,6 +44,8 @@ public class PassSigningController {
             logger.info("OpenSSL process exited with code: " + exitCode);
             if (exitCode != 0) {
                 throw new RuntimeException("OpenSSL process failed with code " + exitCode);
+            } else {
+                logger.info("✅ OpenSSL signing completed successfully");
             }
 
         } catch (Exception e) {
