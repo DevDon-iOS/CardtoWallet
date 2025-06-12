@@ -36,6 +36,7 @@ public class CardtoWalletServerApplication {
     @PostMapping("/api/sign")
     public ResponseEntity<byte[]> signManifest(@RequestBody byte[] manifestData) {
         System.out.println("🟢 [Server] /api/sign called");
+        System.out.println("🔍 [Server] Received manifest data of length: " + manifestData.length);
         try {
             // 1. 임시 디렉토리 생성
             Path tempDir = Files.createTempDirectory("signing");
@@ -44,10 +45,11 @@ public class CardtoWalletServerApplication {
 
             // 2. manifest.json 저장
             Files.write(manifestPath, manifestData);
-            System.out.println("✅ [Server] manifest.json saved at: " + manifestPath.toString());
+            System.out.println("📄 [Server] Saved manifest.json at: " + manifestPath.toAbsolutePath());
 
             // 3. OpenSSL로 서명
             Path keyPath = Paths.get("src/main/resources/certs/key.pem").toAbsolutePath();
+            System.out.println("🔧 [Server] OpenSSL command: openssl dgst -sha1 -binary -sign " + keyPath + " -out " + signaturePath + " " + manifestPath);
             ProcessBuilder pb = new ProcessBuilder(
                 "openssl", "dgst", "-sha1", "-binary", "-sign", keyPath.toString(), "-out", signaturePath.toString(), manifestPath.toString()
             );
@@ -61,7 +63,8 @@ public class CardtoWalletServerApplication {
 
             // 4. 서명 결과 반환
             byte[] signatureBytes = Files.readAllBytes(signaturePath);
-            System.out.println("✅ [Server] Signature created successfully");
+            System.out.println("📦 [Server] Signature file size: " + signatureBytes.length + " bytes");
+            System.out.println("✅ [Server] Returning signature to client.");
             return ResponseEntity.ok()
                     .header(HttpHeaders.CONTENT_TYPE, "application/octet-stream")
                     .body(signatureBytes);
