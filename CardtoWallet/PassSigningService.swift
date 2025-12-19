@@ -10,24 +10,24 @@ import Foundation
 final class PassSigningService: @unchecked Sendable {
     static let shared = PassSigningService()
     
-    private let serverURL = URL(string: "https://cardtowallet-production-4471.up.railway.app/api/sign")! // URL
+    private let serverURL = URL(string: "https://cardtowallet-production-4471.up.railway.app/api/pkpass/sign")! // URL
 
     private init() {}
 
-    /// 서버에 manifest.json을 업로드하고 signature를 받아오는 함수
-    func requestSignature(
-        for manifestData: Data,
+    /// 서버에 unsigned pkpass를 업로드하고 signed pkpass를 받아오는 함수
+    func requestSignedPkpass(
+        for unsignedPkpassData: Data,
         completion: @escaping @Sendable (Result<Data, Error>) -> Void
     ) {
         var request = URLRequest(url: serverURL)
         request.httpMethod = "POST"
         request.setValue("application/octet-stream", forHTTPHeaderField: "Content-Type")
-        request.httpBody = manifestData
+        request.httpBody = unsignedPkpassData
 
         print("[PassSigningService] Sending request to: \(serverURL)")
         print("[PassSigningService] Request HTTP method: \(request.httpMethod ?? "")")
         print("[PassSigningService] Request headers: \(request.allHTTPHeaderFields ?? [:])")
-        print("[PassSigningService] Manifest data size: \(manifestData.count) bytes")
+        print("[PassSigningService] Unsigned pkpass data size: \(unsignedPkpassData.count) bytes")
 
         let task = URLSession.shared.dataTask(with: request) { data, response, error in
             print("[PassSigningService] Received response: \(String(describing: response))")
@@ -38,12 +38,22 @@ final class PassSigningService: @unchecked Sendable {
                 return
             }
 
-            if let httpResponse = response as? HTTPURLResponse {
-                print("[PassSigningService] HTTP status code: \(httpResponse.statusCode)")
+            guard let httpResponse = response as? HTTPURLResponse else {
+                let statusError = NSError(domain: "PassSigningService", code: 1, userInfo: [NSLocalizedDescriptionKey: "No HTTP response from server"])
+                print("[PassSigningService] No HTTPURLResponse received.")
+                completion(.failure(statusError))
+                return
             }
 
-            guard let httpResponse = response as? HTTPURLResponse, httpResponse.statusCode == 200 else {
-                let statusError = NSError(domain: "PassSigningService", code: 1, userInfo: [NSLocalizedDescriptionKey: "Invalid response from server"])
+            print("[PassSigningService] HTTP status code: \(httpResponse.statusCode)")
+
+            guard httpResponse.statusCode == 200 else {
+                let statusError = NSError(
+                    domain: "PassSigningService",
+                    code: httpResponse.statusCode,
+                    userInfo: [NSLocalizedDescriptionKey: "Invalid response from server. Status code: \(httpResponse.statusCode)"]
+                )
+                print("[PassSigningService] Invalid status code: \(httpResponse.statusCode)")
                 completion(.failure(statusError))
                 return
             }
@@ -55,7 +65,7 @@ final class PassSigningService: @unchecked Sendable {
                 return
             }
 
-            print("[PassSigningService] Signature received successfully, size: \(data.count) bytes")
+            print("[PassSigningService] Signed pkpass received successfully, size: \(data.count) bytes")
             completion(.success(data))
         }
 

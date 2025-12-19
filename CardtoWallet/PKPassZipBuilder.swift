@@ -59,22 +59,23 @@ struct PKPassZipBuilder {
                 try manifestData.write(to: tempDir.appendingPathComponent("manifest.json"))
                 print("✅ manifest.json created at: \(tempDir.appendingPathComponent("manifest.json").path)")
 
-                // 4. 서버에 서명 요청
-                print("📨 Sending manifest data to signature service...")
-                PassSigningService.shared.requestSignature(for: manifestData) { result in
+                // 4. unsigned pkpass 생성
+                let unsignedPkpassURL = tempDir.appendingPathComponent("unsigned.pkpass")
+                try self.zipDirectory(inputDir: tempDir, outputURL: unsignedPkpassURL)
+                print("📦 unsigned.pkpass created at: \(unsignedPkpassURL.path)")
+
+                // 5. 서버에 unsigned pkpass 전송
+                let unsignedPkpassData = try Data(contentsOf: unsignedPkpassURL)
+                print("📨 Sending unsigned pkpass to signature service...")
+                PassSigningService.shared.requestSignedPkpass(for: unsignedPkpassData) { result in
                     switch result {
-                    case .success(let signature):
-                        print("✅ Received signature, writing to file...")
+                    case .success(let signedPkpassData):
+                        print("✅ Received signed pkpass, writing to file...")
                         do {
-                            // 5. signature 저장
-                            try signature.write(to: tempDir.appendingPathComponent("signature"))
-
-                            // 6. .pkpass zip 생성
-                            let pkpassURL = tempDir.appendingPathComponent("final.pkpass")
-                            try self.zipDirectory(inputDir: tempDir, outputURL: pkpassURL)
-
+                            let signedPkpassURL = tempDir.appendingPathComponent("signed.pkpass")
+                            try signedPkpassData.write(to: signedPkpassURL)
                             DispatchQueue.main.async {
-                                completion(.success(pkpassURL))
+                                completion(.success(signedPkpassURL))
                             }
                         } catch {
                             DispatchQueue.main.async {
@@ -82,7 +83,7 @@ struct PKPassZipBuilder {
                             }
                         }
                     case .failure(let error):
-                        print("❌ Failed to get signature: \(error.localizedDescription)")
+                        print("❌ Failed to get signed pkpass: \(error.localizedDescription)")
                         DispatchQueue.main.async {
                             completion(.failure(error))
                         }
@@ -124,10 +125,14 @@ struct PKPassZipBuilder {
     private func generateManifest(for dir: URL) throws -> [String: String] {
         var manifest: [String: String] = [:]
         let contents = try FileManager.default.contentsOfDirectory(at: dir, includingPropertiesForKeys: nil)
-        for file in contents where file.lastPathComponent != "final.pkpass" {
+        for file in contents {
+            let filename = file.lastPathComponent
+            if filename == "manifest.json" || filename == "unsigned.pkpass" || filename == "signed.pkpass" {
+                continue
+            }
             let data = try Data(contentsOf: file)
             let sha1 = Insecure.SHA1.hash(data: data).map { String(format: "%02x", $0) }.joined()
-            manifest[file.lastPathComponent] = sha1
+            manifest[filename] = sha1
         }
         return manifest
     }
