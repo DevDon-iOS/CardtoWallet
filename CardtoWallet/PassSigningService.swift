@@ -10,7 +10,13 @@ import Foundation
 final class PassSigningService: @unchecked Sendable {
     static let shared = PassSigningService()
     
-    private let serverURL = URL(string: "https://cardtowallet-production-4471.up.railway.app/api/pkpass/sign")! // URL
+    private let serverURL: URL = {
+        var components = URLComponents()
+        components.scheme = "https"
+        components.host = "cardtowallet-server-production.up.railway.app"
+        components.path = "/api/pkpass/sign"
+        return components.url!
+    }()
 
     private init() {}
 
