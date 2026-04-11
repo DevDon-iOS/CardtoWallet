@@ -1,0 +1,12 @@
+.DS_Store
+.sync-conflict-*
+*.sync-conflict-*
+
+.stfolder/
+
+CardtoWallet.xcodeproj/project.xcworkspace/xcuserdata/
+CardtoWallet.xcodeproj/xcuserdata/
+prd.txt
+태스크.txt
+기능 명세서.txt
+api명세서.txt
