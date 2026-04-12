@@ -45,7 +45,6 @@ struct ContentView: View {
                     NavigationLink(destination: SettingView()) {
                         Image(systemName: "gear")
                             .foregroundColor(Color.primary)
-                            .offset(x: -10, y: 17)
                     }
                 }
             }
