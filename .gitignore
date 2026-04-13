@@ -1,6 +1,11 @@
 .DS_Store
 .sync-conflict-*
 *.sync-conflict-*
+server/
+*.jar
+*.zip
+*.pkpass
+Dockerfile.sync-conflict-*
 
 .stfolder/
 
