@@ -102,14 +102,28 @@ struct PKPassZipBuilder {
     private func makePassJSON(from data: PKPassData) throws -> Data {
         let jsonObject: [String: Any] = [
             "formatVersion": 1,
-            "passTypeIdentifier": "pass.com.example.card",
+            "passTypeIdentifier": "pass.com.DonLee.CardtoWallet",
             "serialNumber": data.serialNumber,
-            "teamIdentifier": "ABCDE12345",
+            "teamIdentifier": "2W9KP2B6Y9",
             "organizationName": data.organizationName,
             "description": "디지털 카드",
             "logoText": data.logoText,
             "foregroundColor": "rgb(255, 255, 255)",
             "backgroundColor": data.backgroundColor,
+            "barcodes": [
+                [
+                    "format": "PKBarcodeFormatCode128",
+                    "message": data.balance,
+                    "messageEncoding": "iso-8859-1",
+                    "altText": data.balance
+                ]
+            ],
+            "barcode": [
+                "format": "PKBarcodeFormatCode128",
+                "message": data.balance,
+                "messageEncoding": "iso-8859-1",
+                "altText": data.balance
+            ],
             "generic": [
                 "primaryFields": [
                     ["key": "name", "label": "이름", "value": data.name]
