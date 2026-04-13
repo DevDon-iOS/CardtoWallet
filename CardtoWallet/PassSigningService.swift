@@ -13,7 +13,7 @@ final class PassSigningService: @unchecked Sendable {
     private let serverURL: URL = {
         var components = URLComponents()
         components.scheme = "https"
-        components.host = "cardtowallet-server-production.up.railway.app"
+        components.host = "cardtowallet-server-dev-production.up.railway.app"
         components.path = "/api/pkpass/sign"
         return components.url!
     }()
