@@ -60,6 +60,7 @@ final class CardtoWalletUITests: XCTestCase {
             XCTAssertGreaterThan(app.frame.width, app.frame.height)
             XCTAssertTrue(number.isHittable)
         }
+        XCTAssertTrue(app.descendants(matching: .any)["privacy.policy"].waitForExistence(timeout: 5))
         capture("Home")
         tap(app.buttons["업종별로 찾기"])
         let market = app.buttons["편의점·마트"]

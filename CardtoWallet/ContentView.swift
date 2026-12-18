@@ -79,6 +79,13 @@ struct ContentView: View {
                                     .frame(maxWidth: .infinity, alignment: .leading)
                                     .padding(.horizontal, 32).padding(.top, 10)
                             }
+                            if let policy = URL(string: "https://github.com/DevDon-iOS/CardtoWallet/blob/main/PRIVACY.md") {
+                                Link("개인정보 처리방침", destination: policy)
+                                    .font(.footnote)
+                                    .foregroundStyle(.secondary)
+                                    .frame(minHeight: 44)
+                                    .accessibilityIdentifier("privacy.policy")
+                            }
                         }.padding(.bottom, 16)
                     }.scrollDismissesKeyboard(.interactively).scrollIndicators(.hidden)
                     if focus == nil {
