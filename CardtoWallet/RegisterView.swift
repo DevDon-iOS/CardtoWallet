@@ -56,7 +56,7 @@ struct RegisterView: View {
                     ))
                     try Task.checkCancellation()
                     let pass = try PKPass(data: data)
-                    guard pass.passTypeIdentifier == "pass.com.DonLee.CardtoWallet",
+                    guard pass.passTypeIdentifier == "pass.com.codling.cardtowallet",
                           PKAddPassesViewController.canAddPasses(),
                           let controller = PKAddPassesViewController(pass: pass) else {
                         failed = true
