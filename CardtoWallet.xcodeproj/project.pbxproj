@@ -8,7 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		F6EE23C42DAFB7BF000112DB /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F6EE23C32DAFB7BF000112DB /* UIKit.framework */; };
-		F6EE23C72DAFB9F8000112DB /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = F6EE23C62DAFB9F8000112DB /* ZIPFoundation */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -43,7 +42,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				F6EE23C42DAFB7BF000112DB /* UIKit.framework in Frameworks */,
-				F6EE23C72DAFB9F8000112DB /* ZIPFoundation in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -95,7 +93,6 @@
 			);
 			name = CardtoWallet;
 			packageProductDependencies = (
-				F6EE23C62DAFB9F8000112DB /* ZIPFoundation */,
 			);
 			productName = CardtoWallet;
 			productReference = F62E9DB22D621BD500E5E1B0 /* CardtoWallet.app */;
@@ -126,7 +123,6 @@
 			mainGroup = F62E9DA92D621BD500E5E1B0;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				F6EE23C52DAFB9F8000112DB /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = F62E9DB32D621BD500E5E1B0 /* Products */;
@@ -195,7 +191,7 @@
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = 2W9KP2B6Y9;
+				DEVELOPMENT_TEAM = 7KL6NFBYCF;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -258,7 +254,7 @@
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = 2W9KP2B6Y9;
+				DEVELOPMENT_TEAM = 7KL6NFBYCF;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -307,7 +303,7 @@
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.1;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.DonLee.CardtoWallet;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codling.cardtowallet;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -349,7 +345,7 @@
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.1;
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.DonLee.CardtoWallet;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codling.cardtowallet;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -384,24 +380,6 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		F6EE23C52DAFB9F8000112DB /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/weichsel/ZIPFoundation";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 0.9.19;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		F6EE23C62DAFB9F8000112DB /* ZIPFoundation */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = F6EE23C52DAFB9F8000112DB /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
-			productName = ZIPFoundation;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = F62E9DAA2D621BD500E5E1B0 /* Project object */;
 }
