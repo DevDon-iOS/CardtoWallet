@@ -10,11 +10,12 @@ struct WalletAction: View {
 
     var body: some View {
         let request = card.request()
+        let disabledOpacity = scheme == .dark ? 0.82 : 0.51
         AddPassToWalletButton { issuing = true }
             .addPassToWalletButtonStyle(scheme == .dark ? .blackOutline : .black)
             .frame(maxWidth: .infinity).frame(height: 55)
             .disabled(request == nil || issuing || passSheet != nil)
-            .opacity(issuing ? 0 : request == nil ? 0.51 : 1)
+            .opacity(issuing ? 0 : request == nil ? disabledOpacity : 1)
             .overlay {
                 if issuing {
                     ProgressView().accessibilityLabel("패스 발급 중")

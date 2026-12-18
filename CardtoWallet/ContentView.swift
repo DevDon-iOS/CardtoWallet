@@ -185,6 +185,8 @@ struct ContentView: View {
             } label: {
                 VStack(spacing: 20) {
                     BrandMark(name: card.company, size: 96).clipShape(Circle())
+                        .id(card.company)
+                        .transition(reduced ? .identity : .opacity.combined(with: .scale(scale: 0.92)))
                         .shadow(color: .black.opacity(0.08), radius: 12, y: 5).frame(height: 120)
                     HStack(spacing: 10) {
                         Text(card.company).font(.headline).lineLimit(2)
@@ -253,7 +255,10 @@ struct ContentView: View {
                 }.frame(minHeight: 64).contentShape(Rectangle())
             }.buttonStyle(.plain).accessibilityIdentifier("member.expiry")
         }.padding(.horizontal, 20)
-            .background(.background, in: RoundedRectangle(cornerRadius: 27, style: .continuous))
+            .background(
+                Color(uiColor: .secondarySystemGroupedBackground),
+                in: RoundedRectangle(cornerRadius: 27, style: .continuous)
+            )
             .padding(.horizontal, 20)
     }
 
