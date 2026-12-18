@@ -1,105 +1,98 @@
 import SwiftUI
 import PassKit
-import CryptoKit
-import ZIPFoundation
 
-struct RegisterView: View {
-    let brandName: String
-    @Environment(\.dismiss) private var dismiss
-    @State private var name: String = ""
-    @State private var membershipNumber: String = ""
-    @State private var expirationDate: Date = Date()
-    @State private var noExpiration: Bool = false
-    @State private var showingShareSheet = false
-    @State private var pkpassURL: URL?
+struct WalletAction: View {
+    @Binding var card: MembershipForm
+    @Binding var issuing: Bool
+    @Environment(\.colorScheme) private var scheme
+    @State private var failure: String?
+    @State private var passSheet: PassPresentation?
 
     var body: some View {
-        NavigationStack {
-            Form {
-                Section(header: Text("Member Information")) {
-                    TextField("사용자명", text: $name)
-                    TextField("멤버십 번호", text: $membershipNumber)
-                    Toggle("만료일 없음", isOn: $noExpiration)
-                    if !noExpiration {
-                        DatePicker("만료일", selection: $expirationDate, displayedComponents: [.date])
+        let request = card.request()
+        let disabledOpacity = scheme == .dark ? 0.82 : 0.51
+        AddPassToWalletButton { issuing = true }
+            .addPassToWalletButtonStyle(scheme == .dark ? .blackOutline : .black)
+            .frame(maxWidth: .infinity).frame(height: 55)
+            .disabled(request == nil || issuing || passSheet != nil)
+            .opacity(issuing ? 0 : request == nil ? disabledOpacity : 1)
+            .overlay {
+                if issuing {
+                    ProgressView().accessibilityLabel("패스 발급 중")
+                }
+            }
+            .accessibilityIdentifier("wallet.add")
+            .sheet(item: $passSheet) { sheet in
+                WalletSheet(controller: sheet.controller) { passSheet = nil }
+                    .onDisappear {
+                        if PKPassLibrary().containsPass(sheet.pass) { card = MembershipForm() }
+                    }
+            }
+            .task(id: issuing) {
+                guard issuing else { return }
+                defer { issuing = false }
+                guard let request else { return }
+                do {
+                    let pass = try await PassSigningService.issue(request)
+                    try Task.checkCancellation()
+                    guard pass.passTypeIdentifier == "pass.com.codling.cardtowallet",
+                          PKAddPassesViewController.canAddPasses(),
+                          let controller = PKAddPassesViewController(pass: pass) else {
+                        failure = "이 기기에서 Apple 지갑에 패스를 추가할 수 없습니다."
+                        return
+                    }
+                    passSheet = PassPresentation(pass: pass, controller: controller)
+                } catch {
+                    guard !Task.isCancelled else { return }
+                    switch error {
+                    case let problem as PassSigningService.Failure: failure = problem.errorDescription
+                    case is URLError: failure = "네트워크 연결을 확인하고 다시 시도해 주세요."
+                    default: failure = "패스를 확인할 수 없습니다. 다시 시도해 주세요."
                     }
                 }
-                Button(action: {
-                    generatePass()
-                }) {
-                    Text("Add to Apple Wallet")
-                        .frame(maxWidth: .infinity)
-                        .padding()
-                        .background(Color.black)
-                        .foregroundColor(.white)
-                        .cornerRadius(8)
-                }
-                .disabled(name.isEmpty || membershipNumber.isEmpty || brandName.isEmpty)
             }
-            .navigationBarTitle(brandName, displayMode: .inline)
-            .sheet(isPresented: $showingShareSheet) {
-                if let url = pkpassURL {
-                    ShareSheet(activityItems: [url])
-                }
+            .alert("패스를 추가할 수 없습니다.", isPresented: Binding(
+                get: { failure != nil }, set: { if !$0 { failure = nil } }
+            )) {
+                Button("확인", role: .cancel) {}
+            } message: {
+                Text(failure ?? "")
             }
-            .toolbar {
-                ToolbarItem(placement: .principal) {
-                    Text(brandName)
-                        .font(.headline)
-                }
-            }
-            .navigationBarTitleDisplayMode(.inline)
-        }
-    }
-    func generatePass() {
-        print("🟢 [iOS] generatePass() 시작")
-        let builder = PKPassZipBuilder()
-        let data = PKPassZipBuilder.PKPassData(
-            serialNumber: UUID().uuidString,
-            name: name,
-            balance: membershipNumber,
-            organizationName: brandName,
-            backgroundColor: "rgb(0, 0, 0)",
-            logoText: brandName,
-            brandKey: brandName.lowercased()
-        )
-        print("🟢 [iOS] 데이터 준비 완료: \(data)")
-
-        builder.buildPass(with: data) { result in
-            print("🟢 [iOS] builder.buildPass 시작")
-            switch result {
-            case .success(let pkpassURL):
-                print("🟢 [iOS] buildPass 성공. 파일 경로: \(pkpassURL)")
-                DispatchQueue.main.async {
-                    self.pkpassURL = pkpassURL
-                    do {
-                        let pass = try PKPass(data: Data(contentsOf: pkpassURL))
-                        if let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
-                           let rootVC = scene.windows.first?.rootViewController,
-                           let vc = PKAddPassesViewController(pass: pass) {
-                            rootVC.present(vc, animated: true)
-                        }
-                    } catch {
-                        print("[ERROR] PKPass 로드 실패: \(error)")
-                    }
-                }
-            case .failure(let error):
-                print("🔴 [iOS] buildPass 실패: \(error)")
-            }
-        }
     }
 }
 
-struct ShareSheet: UIViewControllerRepresentable {
-    var activityItems: [Any]
+private struct PassPresentation: Identifiable {
+    let id = UUID()
+    let pass: PKPass
+    let controller: PKAddPassesViewController
+}
 
-    func makeUIViewController(context: Context) -> UIActivityViewController {
-        UIActivityViewController(activityItems: activityItems, applicationActivities: nil)
+private struct WalletSheet: UIViewControllerRepresentable {
+    let controller: PKAddPassesViewController
+    let finish: () -> Void
+
+    final class Coordinator: NSObject, PKAddPassesViewControllerDelegate {
+        let finish: () -> Void
+
+        init(finish: @escaping () -> Void) {
+            self.finish = finish
+        }
+
+        func addPassesViewControllerDidFinish(_ controller: PKAddPassesViewController) {
+            finish()
+        }
     }
 
-    func updateUIViewController(_ uiViewController: UIActivityViewController, context: Context) {}
+    func makeCoordinator() -> Coordinator { Coordinator(finish: finish) }
+
+    func makeUIViewController(context: Context) -> PKAddPassesViewController {
+        controller.delegate = context.coordinator
+        return controller
+    }
+
+    func updateUIViewController(_ controller: PKAddPassesViewController, context: Context) {}
 }
-// MARK: - Canvas Preview
+
 #Preview {
-    RegisterView(brandName: "Starbucks")
+    WalletAction(card: .constant(MembershipForm()), issuing: .constant(false))
 }

@@ -8,12 +8,30 @@
 
 /* Begin PBXBuildFile section */
 		F6EE23C42DAFB7BF000112DB /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F6EE23C32DAFB7BF000112DB /* UIKit.framework */; };
-		F6EE23C72DAFB9F8000112DB /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = F6EE23C62DAFB9F8000112DB /* ZIPFoundation */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6F283CC18AA41283BB4D2CE5 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F62E9DAA2D621BD500E5E1B0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F62E9DB12D621BD500E5E1B0;
+			remoteInfo = CardtoWallet;
+		};
+		D4095653E4F4AF32400A852D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F62E9DAA2D621BD500E5E1B0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F62E9DB12D621BD500E5E1B0;
+			remoteInfo = CardtoWallet;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		F62E9DB22D621BD500E5E1B0 /* CardtoWallet.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CardtoWallet.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F6EE23C32DAFB7BF000112DB /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.4.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
+		D6B7EC8BA32A021D9C8B1A37 /* CardtoWalletTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CardtoWalletTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5EE616BA5028AA116E350F3C /* CardtoWalletUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CardtoWalletUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -35,6 +53,16 @@
 			path = CardtoWallet;
 			sourceTree = "<group>";
 		};
+		DE156F2FE21C14977DB1FFF1 /* CardtoWalletTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CardtoWalletTests;
+			sourceTree = "<group>";
+		};
+		4418C7F0F30799D4BF67F77E /* CardtoWalletUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CardtoWalletUITests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -43,7 +71,20 @@
 			buildActionMask = 2147483647;
 			files = (
 				F6EE23C42DAFB7BF000112DB /* UIKit.framework in Frameworks */,
-				F6EE23C72DAFB9F8000112DB /* ZIPFoundation in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6563F4882AC3A7C5A7A8B536 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		95AA015E0FF1E30B80F5CA26 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -54,6 +95,8 @@
 			isa = PBXGroup;
 			children = (
 				F62E9DB42D621BD500E5E1B0 /* CardtoWallet */,
+				DE156F2FE21C14977DB1FFF1 /* CardtoWalletTests */,
+				4418C7F0F30799D4BF67F77E /* CardtoWalletUITests */,
 				F6EE23C22DAFB7BF000112DB /* Frameworks */,
 				F62E9DB32D621BD500E5E1B0 /* Products */,
 			);
@@ -63,6 +106,8 @@
 			isa = PBXGroup;
 			children = (
 				F62E9DB22D621BD500E5E1B0 /* CardtoWallet.app */,
+				D6B7EC8BA32A021D9C8B1A37 /* CardtoWalletTests.xctest */,
+				5EE616BA5028AA116E350F3C /* CardtoWalletUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -95,11 +140,56 @@
 			);
 			name = CardtoWallet;
 			packageProductDependencies = (
-				F6EE23C62DAFB9F8000112DB /* ZIPFoundation */,
 			);
 			productName = CardtoWallet;
 			productReference = F62E9DB22D621BD500E5E1B0 /* CardtoWallet.app */;
 			productType = "com.apple.product-type.application";
+		};
+		ED1FED3E8ADCDBEBFC935946 /* CardtoWalletTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = ACCA1AD72AC3122F1609A176 /* Build configuration list for PBXNativeTarget "CardtoWalletTests" */;
+			buildPhases = (
+				41333D70393847690632F1B5 /* Sources */,
+				6563F4882AC3A7C5A7A8B536 /* Frameworks */,
+				219E1560B517E6750706D8EF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7E98E30D45BBF27EBF66BA73 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				DE156F2FE21C14977DB1FFF1 /* CardtoWalletTests */,
+			);
+			name = CardtoWalletTests;
+			packageProductDependencies = (
+			);
+			productName = CardtoWalletTests;
+			productReference = D6B7EC8BA32A021D9C8B1A37 /* CardtoWalletTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FAA7084D768B222CA5359A1D /* CardtoWalletUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA13FEBEB45621FE67115CD8 /* Build configuration list for PBXNativeTarget "CardtoWalletUITests" */;
+			buildPhases = (
+				76D602AFF5881998940B3F48 /* Sources */,
+				95AA015E0FF1E30B80F5CA26 /* Frameworks */,
+				893CED6D9FCD1F7E91F85BA4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ABA653EDB393C58833021DA1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				4418C7F0F30799D4BF67F77E /* CardtoWalletUITests */,
+			);
+			name = CardtoWalletUITests;
+			packageProductDependencies = (
+			);
+			productName = CardtoWalletUITests;
+			productReference = 5EE616BA5028AA116E350F3C /* CardtoWalletUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
@@ -114,6 +204,14 @@
 					F62E9DB12D621BD500E5E1B0 = {
 						CreatedOnToolsVersion = 16.2;
 					};
+					ED1FED3E8ADCDBEBFC935946 = {
+						CreatedOnToolsVersion = 27.3;
+						TestTargetID = F62E9DB12D621BD500E5E1B0;
+					};
+					FAA7084D768B222CA5359A1D = {
+						CreatedOnToolsVersion = 27.3;
+						TestTargetID = F62E9DB12D621BD500E5E1B0;
+					};
 				};
 			};
 			buildConfigurationList = F62E9DAD2D621BD500E5E1B0 /* Build configuration list for PBXProject "CardtoWallet" */;
@@ -126,7 +224,6 @@
 			mainGroup = F62E9DA92D621BD500E5E1B0;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				F6EE23C52DAFB9F8000112DB /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = F62E9DB32D621BD500E5E1B0 /* Products */;
@@ -134,12 +231,28 @@
 			projectRoot = "";
 			targets = (
 				F62E9DB12D621BD500E5E1B0 /* CardtoWallet */,
+				ED1FED3E8ADCDBEBFC935946 /* CardtoWalletTests */,
+				FAA7084D768B222CA5359A1D /* CardtoWalletUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		F62E9DB02D621BD500E5E1B0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		219E1560B517E6750706D8EF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		893CED6D9FCD1F7E91F85BA4 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -156,7 +269,34 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		41333D70393847690632F1B5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		76D602AFF5881998940B3F48 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7E98E30D45BBF27EBF66BA73 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F62E9DB12D621BD500E5E1B0 /* CardtoWallet */;
+			targetProxy = 6F283CC18AA41283BB4D2CE5 /* PBXContainerItemProxy */;
+		};
+		ABA653EDB393C58833021DA1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F62E9DB12D621BD500E5E1B0 /* CardtoWallet */;
+			targetProxy = D4095653E4F4AF32400A852D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		F62E9DBF2D621BD600E5E1B0 /* Debug */ = {
@@ -195,7 +335,7 @@
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = dwarf;
-				DEVELOPMENT_TEAM = 2W9KP2B6Y9;
+				DEVELOPMENT_TEAM = 7KL6NFBYCF;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -258,7 +398,7 @@
 				COPY_PHASE_STRIP = NO;
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				DEVELOPMENT_TEAM = 2W9KP2B6Y9;
+				DEVELOPMENT_TEAM = 7KL6NFBYCF;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -284,7 +424,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = CardtoWallet/CardtoWallet.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 20261218;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_ASSET_PATHS = "\"CardtoWallet/Preview Content\"";
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -306,8 +446,8 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.1;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.DonLee.CardtoWallet;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codling.cardtowallet;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -326,7 +466,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_ENTITLEMENTS = CardtoWallet/CardtoWallet.entitlements;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 20261218;
 				DEAD_CODE_STRIPPING = YES;
 				DEVELOPMENT_ASSET_PATHS = "\"CardtoWallet/Preview Content\"";
 				ENABLE_HARDENED_RUNTIME = YES;
@@ -348,8 +488,8 @@
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 15.1;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.DonLee.CardtoWallet;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codling.cardtowallet;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = auto;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -358,6 +498,76 @@
 				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				XROS_DEPLOYMENT_TARGET = 2.2;
+			};
+			name = Release;
+		};
+		01C9C2E1968BA80F86C96768 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codling.cardtowallet.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CardtoWallet.app/CardtoWallet";
+			};
+			name = Debug;
+		};
+		5D6EBA01797C72CE4FA7A00D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codling.cardtowallet.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CardtoWallet.app/CardtoWallet";
+			};
+			name = Release;
+		};
+		8A41DCA3094D185DAF97046E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codling.cardtowallet.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CardtoWallet;
+			};
+			name = Debug;
+		};
+		A80A040BF7111899C06B7246 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				PRODUCT_BUNDLE_IDENTIFIER = com.codling.cardtowallet.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = CardtoWallet;
 			};
 			name = Release;
 		};
@@ -382,26 +592,26 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		ACCA1AD72AC3122F1609A176 /* Build configuration list for PBXNativeTarget "CardtoWalletTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				01C9C2E1968BA80F86C96768 /* Debug */,
+				5D6EBA01797C72CE4FA7A00D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EA13FEBEB45621FE67115CD8 /* Build configuration list for PBXNativeTarget "CardtoWalletUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A41DCA3094D185DAF97046E /* Debug */,
+				A80A040BF7111899C06B7246 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 
-/* Begin XCRemoteSwiftPackageReference section */
-		F6EE23C52DAFB9F8000112DB /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/weichsel/ZIPFoundation";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 0.9.19;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		F6EE23C62DAFB9F8000112DB /* ZIPFoundation */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = F6EE23C52DAFB9F8000112DB /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
-			productName = ZIPFoundation;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = F62E9DAA2D621BD500E5E1B0 /* Project object */;
 }

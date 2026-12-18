@@ -54,7 +54,7 @@ jobs:
           # 3. jq를 사용하여 안전하게 JSON Payload 생성
           jq -n \
             --arg prompt "$PROMPT" \
-            --arg diff "$(cat diff.txt)" \
+            --rawfile diff diff.txt \
             '{contents: [{parts: [{text: ($prompt + "\n\n### GIT DIFF ###\n" + $diff)}]}]}' > payload.json
 
           # 4. API 호출 (재시도 로직 및 데이터 분리 적용)
