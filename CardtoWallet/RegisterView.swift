@@ -1,7 +1,5 @@
 import SwiftUI
 import PassKit
-import CryptoKit
-import ZIPFoundation
 
 struct RegisterView: View {
     let brandName: String
@@ -10,8 +8,9 @@ struct RegisterView: View {
     @State private var membershipNumber: String = ""
     @State private var expirationDate: Date = Date()
     @State private var noExpiration: Bool = false
-    @State private var showingShareSheet = false
-    @State private var pkpassURL: URL?
+    @State private var issuing = false
+    @State private var failed = false
+    @State private var passSheet: PassPresentation?
 
     var body: some View {
         NavigationStack {
@@ -25,22 +24,51 @@ struct RegisterView: View {
                     }
                 }
                 Button(action: {
-                    generatePass()
+                    issuing = true
                 }) {
                     Text("Add to Apple Wallet")
+                        .opacity(issuing ? 0 : 1)
+                        .overlay { if issuing { ProgressView().tint(.white) } }
                         .frame(maxWidth: .infinity)
                         .padding()
                         .background(Color.black)
                         .foregroundColor(.white)
                         .cornerRadius(8)
                 }
-                .disabled(name.isEmpty || membershipNumber.isEmpty || brandName.isEmpty)
+                .disabled(issuing || name.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ||
+                          membershipNumber.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || brandName.isEmpty)
             }
             .navigationBarTitle(brandName, displayMode: .inline)
-            .sheet(isPresented: $showingShareSheet) {
-                if let url = pkpassURL {
-                    ShareSheet(activityItems: [url])
+            .sheet(item: $passSheet) { sheet in
+                WalletSheet(controller: sheet.controller) {
+                    passSheet = nil
+                    if PKPassLibrary().containsPass(sheet.pass) { dismiss() }
                 }
+            }
+            .task(id: issuing) {
+                guard issuing else { return }
+                defer { issuing = false }
+                do {
+                    let expiration = Calendar.current.dateInterval(of: .day, for: expirationDate)?.end
+                    let data = try await PassSigningService.issue(.init(
+                        brand: brandName, name: name, membershipNumber: membershipNumber,
+                        expirationDate: noExpiration ? nil : expiration
+                    ))
+                    try Task.checkCancellation()
+                    let pass = try PKPass(data: data)
+                    guard pass.passTypeIdentifier == "pass.com.DonLee.CardtoWallet",
+                          PKAddPassesViewController.canAddPasses(),
+                          let controller = PKAddPassesViewController(pass: pass) else {
+                        failed = true
+                        return
+                    }
+                    passSheet = PassPresentation(pass: pass, controller: controller)
+                } catch {
+                    if !Task.isCancelled { failed = true }
+                }
+            }
+            .alert("패스를 추가할 수 없습니다.", isPresented: $failed) {
+                Button("확인", role: .cancel) {}
             }
             .toolbar {
                 ToolbarItem(placement: .principal) {
@@ -51,54 +79,40 @@ struct RegisterView: View {
             .navigationBarTitleDisplayMode(.inline)
         }
     }
-    func generatePass() {
-        print("🟢 [iOS] generatePass() 시작")
-        let builder = PKPassZipBuilder()
-        let data = PKPassZipBuilder.PKPassData(
-            serialNumber: UUID().uuidString,
-            name: name,
-            balance: membershipNumber,
-            organizationName: brandName,
-            backgroundColor: "rgb(0, 0, 0)",
-            logoText: brandName,
-            brandKey: brandName.lowercased()
-        )
-        print("🟢 [iOS] 데이터 준비 완료: \(data)")
+}
 
-        builder.buildPass(with: data) { result in
-            print("🟢 [iOS] builder.buildPass 시작")
-            switch result {
-            case .success(let pkpassURL):
-                print("🟢 [iOS] buildPass 성공. 파일 경로: \(pkpassURL)")
-                DispatchQueue.main.async {
-                    self.pkpassURL = pkpassURL
-                    do {
-                        let pass = try PKPass(data: Data(contentsOf: pkpassURL))
-                        if let scene = UIApplication.shared.connectedScenes.first as? UIWindowScene,
-                           let rootVC = scene.windows.first?.rootViewController,
-                           let vc = PKAddPassesViewController(pass: pass) {
-                            rootVC.present(vc, animated: true)
-                        }
-                    } catch {
-                        print("[ERROR] PKPass 로드 실패: \(error)")
-                    }
-                }
-            case .failure(let error):
-                print("🔴 [iOS] buildPass 실패: \(error)")
-            }
+private struct PassPresentation: Identifiable {
+    let id = UUID()
+    let pass: PKPass
+    let controller: PKAddPassesViewController
+}
+
+private struct WalletSheet: UIViewControllerRepresentable {
+    let controller: PKAddPassesViewController
+    let finish: () -> Void
+
+    final class Coordinator: NSObject, PKAddPassesViewControllerDelegate {
+        let finish: () -> Void
+
+        init(finish: @escaping () -> Void) {
+            self.finish = finish
+        }
+
+        func addPassesViewControllerDidFinish(_ controller: PKAddPassesViewController) {
+            finish()
         }
     }
-}
 
-struct ShareSheet: UIViewControllerRepresentable {
-    var activityItems: [Any]
+    func makeCoordinator() -> Coordinator { Coordinator(finish: finish) }
 
-    func makeUIViewController(context: Context) -> UIActivityViewController {
-        UIActivityViewController(activityItems: activityItems, applicationActivities: nil)
+    func makeUIViewController(context: Context) -> PKAddPassesViewController {
+        controller.delegate = context.coordinator
+        return controller
     }
 
-    func updateUIViewController(_ uiViewController: UIActivityViewController, context: Context) {}
+    func updateUIViewController(_ controller: PKAddPassesViewController, context: Context) {}
 }
+
 // MARK: - Canvas Preview
 #Preview {
     RegisterView(brandName: "Starbucks")

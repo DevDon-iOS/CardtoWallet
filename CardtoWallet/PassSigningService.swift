@@ -7,74 +7,44 @@
 
 import Foundation
 
-final class PassSigningService: @unchecked Sendable {
-    static let shared = PassSigningService()
-    
-    private let serverURL: URL = {
-        var components = URLComponents()
-        components.scheme = "https"
-        components.host = "cardtowallet-server-production.up.railway.app"
-        components.path = "/api/pkpass/sign"
-        return components.url!
-    }()
+enum PassSigningService {
+    struct Membership: Encodable, Sendable {
+        let brand: String
+        let name: String
+        let membershipNumber: String
+        let expirationDate: Date?
+        let barcode = "code128"
+    }
 
-    private init() {}
-
-    /// 서버에 unsigned pkpass를 업로드하고 signed pkpass를 받아오는 함수
-    func requestSignedPkpass(
-        for unsignedPkpassData: Data,
-        completion: @escaping @Sendable (Result<Data, Error>) -> Void
-    ) {
-        var request = URLRequest(url: serverURL)
-        request.httpMethod = "POST"
-        request.setValue("application/octet-stream", forHTTPHeaderField: "Content-Type")
-        request.httpBody = unsignedPkpassData
-
-        print("[PassSigningService] Sending request to: \(serverURL)")
-        print("[PassSigningService] Request HTTP method: \(request.httpMethod ?? "")")
-        print("[PassSigningService] Request headers: \(request.allHTTPHeaderFields ?? [:])")
-        print("[PassSigningService] Unsigned pkpass data size: \(unsignedPkpassData.count) bytes")
-
-        let task = URLSession.shared.dataTask(with: request) { data, response, error in
-            print("[PassSigningService] Received response: \(String(describing: response))")
-
-            if let error = error {
-                print("[PassSigningService] Request failed with error: \(error.localizedDescription)")
-                completion(.failure(error))
-                return
-            }
-
-            guard let httpResponse = response as? HTTPURLResponse else {
-                let statusError = NSError(domain: "PassSigningService", code: 1, userInfo: [NSLocalizedDescriptionKey: "No HTTP response from server"])
-                print("[PassSigningService] No HTTPURLResponse received.")
-                completion(.failure(statusError))
-                return
-            }
-
-            print("[PassSigningService] HTTP status code: \(httpResponse.statusCode)")
-
-            guard httpResponse.statusCode == 200 else {
-                let statusError = NSError(
-                    domain: "PassSigningService",
-                    code: httpResponse.statusCode,
-                    userInfo: [NSLocalizedDescriptionKey: "Invalid response from server. Status code: \(httpResponse.statusCode)"]
-                )
-                print("[PassSigningService] Invalid status code: \(httpResponse.statusCode)")
-                completion(.failure(statusError))
-                return
-            }
-
-            guard let data = data else {
-                print("[PassSigningService] No data received from server.")
-                let dataError = NSError(domain: "PassSigningService", code: 2, userInfo: [NSLocalizedDescriptionKey: "No data received"])
-                completion(.failure(dataError))
-                return
-            }
-
-            print("[PassSigningService] Signed pkpass received successfully, size: \(data.count) bytes")
-            completion(.success(data))
+    static func issue(_ membership: Membership) async throws -> Data {
+        guard let url = URL(string: "https://cardtowallet.deep-chime-2567.chatgpt.site/api/passes") else {
+            throw URLError(.badURL)
         }
+        var request = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 30)
+        request.httpMethod = "POST"
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        request.setValue("application/vnd.apple.pkpass", forHTTPHeaderField: "Accept")
+        let encoder = JSONEncoder()
+        encoder.dateEncodingStrategy = .iso8601
+        request.httpBody = try encoder.encode(membership)
 
-        task.resume()
+        let (data, response) = try await URLSession.shared.data(for: request, delegate: RedirectBlocker())
+        guard let http = response as? HTTPURLResponse,
+              http.statusCode == 200, http.url == url,
+              http.mimeType == "application/vnd.apple.pkpass", !data.isEmpty else {
+            throw URLError(.badServerResponse)
+        }
+        return data
+    }
+}
+
+private final class RedirectBlocker: NSObject, URLSessionTaskDelegate {
+    func urlSession(
+        _ session: URLSession,
+        task: URLSessionTask,
+        willPerformHTTPRedirection response: HTTPURLResponse,
+        newRequest request: URLRequest
+    ) async -> URLRequest? {
+        nil
     }
 }
