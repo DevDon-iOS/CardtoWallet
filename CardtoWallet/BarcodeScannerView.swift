@@ -80,6 +80,7 @@ struct BarcodeScannerView: View {
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background { preview }
+        .ignoresSafeArea(.keyboard)
         .preferredColorScheme(.dark)
         .photosPicker(isPresented: $showPhotos, selection: $photo, matching: .images)
         .task(id: previewActive ? retryCount : nil) { await updateCamera() }
