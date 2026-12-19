@@ -7,6 +7,8 @@
 
 import SwiftUI
 
+private let pickerTile = Color(uiColor: .secondarySystemGroupedBackground).opacity(0.82)
+
 struct BrandResults: View {
     let query: String
     var scope: Department?
@@ -25,7 +27,10 @@ struct BrandResults: View {
                 ForEach(results.prefix(4)) { brand in row(brand) }
                 if canType { manual }
                 ForEach(results.dropFirst(4)) { brand in row(brand) }
-            }.padding(.horizontal, 26).padding(.bottom, 12)
+            }
+            .padding(.horizontal, 18)
+            .background(pickerTile, in: RoundedRectangle(cornerRadius: 22))
+            .padding(.bottom, 12)
         }
         .scrollDismissesKeyboard(.interactively)
         .id((scope?.rawValue ?? "") + typed)
@@ -40,7 +45,7 @@ struct BrandResults: View {
                     .background(Color.primary.opacity(0.06), in: Circle())
                 Text("‘\(typed)’ 직접 입력").multilineTextAlignment(.leading)
                 Spacer()
-            }.frame(minHeight: 65).contentShape(Rectangle())
+            }.frame(minHeight: 55).contentShape(Rectangle())
         }.buttonStyle(.plain)
     }
 
@@ -50,19 +55,18 @@ struct BrandResults: View {
             choose(brand.name)
         } label: {
             HStack(spacing: 14) {
-                BrandMark(name: brand.name, size: 40)
-                Text(brand.name).font(.body.weight(.medium)).multilineTextAlignment(.leading)
+                Text(brand.name).multilineTextAlignment(.leading)
                 Spacer()
                 if selected == brand.name {
                     Image(systemName: "checkmark").font(.headline).foregroundStyle(.tint)
                 } else if scope != brand.group {
                     Text(brand.group.title).font(.footnote).foregroundStyle(.secondary)
                 }
-            }.frame(minHeight: 65).contentShape(Rectangle())
+            }.frame(minHeight: 55).contentShape(Rectangle())
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(selected == brand.name ? .isSelected : [])
-        Divider().padding(.leading, 54).opacity(0.62)
+        Divider().opacity(0.5)
     }
 }
 
@@ -73,7 +77,7 @@ struct BrandField: View {
     let submit: (String) -> Void
     var body: some View {
         HStack(spacing: 11) {
-            Image(systemName: "magnifyingglass").font(.title3.weight(.medium)).accessibilityHidden(true)
+            Image(systemName: "magnifyingglass").foregroundStyle(.secondary).accessibilityHidden(true)
             TextField(
                 "브랜드 검색 또는 직접 입력", text: $query,
                 prompt: Text("브랜드 검색 또는 직접 입력").foregroundColor(Color(uiColor: .secondaryLabel))
@@ -105,7 +109,7 @@ struct BrandField: View {
                 .accessibilityLabel("지우기")
             }
         }
-        .frame(minHeight: 55).padding(.leading, 19).padding(.trailing, query.isEmpty ? 16 : 6)
+        .frame(minHeight: 52).padding(.leading, 17).padding(.trailing, query.isEmpty ? 16 : 6)
         .contentShape(Capsule())
         .onTapGesture { focus.wrappedValue = true }
         .walletGlass()
@@ -113,82 +117,100 @@ struct BrandField: View {
 }
 
 struct Departments: View {
-    @Binding var path: [Department]
     let selected: String
     let choose: (String) -> Void
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.dynamicTypeSize) private var type
+    @Environment(\.colorScheme) private var scheme
+    @Environment(\.accessibilityReduceMotion) private var reduced
     @State private var query = ""
+    @State private var scope: Department?
     @FocusState private var focus: Bool
 
-    var body: some View {
-        NavigationStack(path: $path) {
-            VStack(spacing: 0) {
-                BrandField(query: $query, focus: $focus, submit: choose)
-                    .padding(.horizontal, 20).padding(.top, 8).padding(.bottom, 10)
-                if !query.isEmpty || focus {
-                    BrandResults(query: query, selected: selected, choose: choose)
-                } else {
-                    ScrollView {
-                        VStack(spacing: 0) {
-                            ForEach(Department.allCases) { group in
-                                Button {
-                                    path.append(group)
-                                } label: {
-                                    HStack(spacing: 14) {
-                                        Text(group.title).font(.body.weight(.medium))
-                                        Spacer()
-                                        HStack(spacing: -7) {
-                                            ForEach(Brand.index.matches("", scope: group).prefix(3)) { brand in
-                                                BrandMark(name: brand.name, size: 31).clipShape(Circle())
-                                                    .overlay(Circle().strokeBorder(.background, lineWidth: 1.2))
-                                            }
-                                        }
-                                        Image(systemName: "chevron.right").font(.footnote.weight(.semibold))
-                                            .foregroundStyle(.tertiary)
-                                    }.frame(minHeight: 60).contentShape(Rectangle())
-                                }.buttonStyle(.plain)
-                                if group != Department.allCases.last { Divider().opacity(0.6) }
-                            }
-                        }.padding(.horizontal, 27)
-                    }
-                }
-            }
-            .navigationTitle("브랜드 선택").navigationBarTitleDisplayMode(.inline)
-            .toolbar {
-                ToolbarItem(placement: .cancellationAction) {
-                    Button(focus || !query.isEmpty ? "검색 취소" : "닫기", systemImage: "xmark") {
-                        if focus || !query.isEmpty {
-                            query = ""
-                            focus = false
-                        } else {
-                            dismiss()
-                        }
-                    }
-                }
-            }
-            .navigationDestination(for: Department.self) { group in
-                DepartmentBrands(scope: group, selected: selected, choose: choose)
-            }
-        }
-        .presentationDragIndicator(.visible)
-        .presentationDetents([.height(697), .large])
-        .presentationContentInteraction(.scrolls)
+    private var columns: [GridItem] {
+        Array(repeating: GridItem(.flexible(), spacing: 12), count: type.isAccessibilitySize ? 1 : 2)
     }
-}
-
-private struct DepartmentBrands: View {
-    let scope: Department
-    let selected: String
-    let choose: (String) -> Void
-    @State private var query = ""
-    @FocusState private var focus: Bool
 
     var body: some View {
         VStack(spacing: 0) {
+            ZStack {
+                Text(scope?.title ?? "브랜드 선택")
+                    .font(.headline).multilineTextAlignment(.center)
+                    .padding(.horizontal, 52).accessibilityAddTraits(.isHeader)
+                HStack {
+                    if scope != nil {
+                        GlassCircle(icon: "chevron.left", label: "뒤로") { show(nil) }
+                    }
+                    Spacer()
+                    GlassCircle(icon: "xmark", label: "닫기") { dismiss() }
+                }
+            }.padding(.top, 22)
             BrandField(query: $query, focus: $focus, scope: scope, submit: choose)
-                .padding(.horizontal, 20).padding(.top, 8).padding(.bottom, 10)
-            BrandResults(query: query, scope: scope, selected: selected, choose: choose)
+                .padding(.top, 18).padding(.bottom, 16)
+            if scope == nil && query.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+                grid
+            } else {
+                BrandResults(query: query, scope: scope, selected: selected, choose: choose)
+            }
         }
-        .navigationTitle(scope.title).navigationBarTitleDisplayMode(.inline)
+        .padding(.horizontal, 20)
+        .presentationDetents(type.isAccessibilitySize ? [.large] : [.height(600), .large])
+        .presentationDragIndicator(.visible)
+        .presentationContentInteraction(.scrolls)
+        .accessibilityAction(.escape) {
+            if scope != nil { show(nil) } else { dismiss() }
+        }
     }
+
+    private func show(_ department: Department?) {
+        focus = false
+        withAnimation(reduced ? nil : .smooth(duration: 0.26)) {
+            query = ""
+            scope = department
+        }
+    }
+
+    private var grid: some View {
+        ScrollView {
+            LazyVGrid(columns: columns, spacing: 12) {
+                ForEach(Department.allCases) { group in
+                    Button {
+                        show(group)
+                    } label: {
+                        VStack(spacing: 10) {
+                            Image(systemName: group.symbol)
+                                .font(.system(size: 23))
+                                .foregroundStyle(scheme == .dark ? Color.cyan : Color(red: 0.10, green: 0.48, blue: 0.57))
+                                .frame(height: 28).accessibilityHidden(true)
+                            Text(group.title).font(.subheadline.weight(.medium))
+                                .multilineTextAlignment(.center)
+                        }
+                        .padding(.vertical, 12)
+                        .frame(maxWidth: .infinity, minHeight: 94)
+                        .background(pickerTile, in: RoundedRectangle(cornerRadius: 22))
+                        .contentShape(Rectangle())
+                    }.buttonStyle(.plain)
+                }
+            }.padding(.bottom, 12)
+        }.scrollDismissesKeyboard(.interactively)
+    }
+}
+
+private extension Department {
+    var symbol: String {
+        switch self {
+        case .cafe: "cup.and.saucer.fill"
+        case .food: "fork.knife"
+        case .market: "cart.fill"
+        case .shopping: "bag.fill"
+        case .points: "p.circle.fill"
+        case .culture: "book.closed.fill"
+        case .travel: "airplane"
+        case .life: "figure.run"
+        }
+    }
+}
+
+#Preview {
+    Departments(selected: "") { _ in }
 }

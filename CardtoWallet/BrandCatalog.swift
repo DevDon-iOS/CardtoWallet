@@ -62,7 +62,10 @@ struct BrandIndex {
     private let names: [String: Brand]
 
     init(items: [Brand]) {
-        departments = Dictionary(grouping: items, by: \.group)
+        let korean = Locale(identifier: "ko_KR")
+        departments = Dictionary(grouping: items, by: \.group).mapValues { brands in
+            brands.sorted { $0.name.compare($1.name, options: [.numeric, .caseInsensitive], locale: korean) == .orderedAscending }
+        }
         names = Dictionary(items.map { (Self.key($0.name), $0) }, uniquingKeysWith: { first, _ in first })
         entries = items.map { brand in
             let aliases = brand.aliases.split(separator: " ").map { Self.key(String($0)) }

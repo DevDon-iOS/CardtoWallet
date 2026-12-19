@@ -131,11 +131,10 @@ struct BarcodeScannerView: View {
     private var brandPicker: some View {
         Button(action: selectBrand) {
             HStack(spacing: 10) {
-                if company.isEmpty {
-                    Logos()
-                } else {
-                    BrandMark(name: company, size: 31).clipShape(Circle())
-                }
+                Image(systemName: "barcode")
+                    .font(.title3.weight(.medium))
+                    .frame(width: 31, height: 31)
+                    .accessibilityHidden(true)
                 Text(company.isEmpty ? "브랜드 선택" : company)
                     .font(.body.weight(.medium))
                     .lineLimit(1)
