@@ -12,14 +12,11 @@ import Testing
 struct MembershipFormTests {
     @Test
     func allCatalogEntriesKeepTheirDisplayNames() throws {
-        let templates = [
-            "스타벅스": "Starbucks", "KT 멤버십": "KT", "이마트": "Emart", "L.POINT": "L.Point", "CU": "CU"
-        ]
-        #expect(Set(templates.keys).isSubset(of: Brand.all.map(\.name)))
+        try #require(Brand.all.count == 191)
         for brand in Brand.all {
             let form = MembershipForm(company: brand.name, number: "0012 3456", name: " 테스트 ")
             let request = try #require(form.request())
-            #expect(request.brand == templates[brand.name, default: "Custom"])
+            #expect(request.brand == "Custom")
             #expect(request.brandName == brand.name)
             #expect(request.name == "테스트")
             #expect(request.membershipNumber == "00123456")
