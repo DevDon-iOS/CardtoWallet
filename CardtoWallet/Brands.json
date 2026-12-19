@@ -2,1910 +2,1146 @@
   {
     "id": "466682252",
     "name": "스타벅스",
-    "original": "스타벅스",
-    "source": "https://apps.apple.com/kr/app/%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4/id466682252",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/3e/bb/b53ebb88-401d-417b-bcda-d4ed51252bcc/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
     "aliases": "starbucks 스벅 starbuckscoffee 스타벅스커피",
     "group": "cafe"
   },
   {
     "id": "1217507712",
     "name": "맥도날드",
-    "original": "맥도날드",
-    "source": "https://apps.apple.com/kr/app/%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C/id1217507712",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/92/0b/fc920b44-c045-5927-5391-13d06fdfcf05/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
     "aliases": "mcdonalds 맥날 mcdonald mcdonald's 맥도널드",
     "group": "food"
   },
   {
     "id": "1604719290",
     "name": "파리바게뜨",
-    "original": "파리바게뜨",
-    "source": "https://apps.apple.com/kr/app/%ED%8C%8C%EB%A6%AC%EB%B0%94%EA%B2%8C%EB%9C%A8/id1604719290",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/63/a1/0e63a110-5ac5-ad15-715a-f7c846d6f2a6/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "paris baguette 파바 파리바게트 parisbaguette",
     "group": "cafe"
   },
   {
     "id": "6742874436",
     "name": "배스킨라빈스",
-    "original": "배스킨라빈스-배라를 배라앱으로!",
-    "source": "https://apps.apple.com/kr/app/%EB%B0%B0%EC%8A%A4%ED%82%A8%EB%9D%BC%EB%B9%88%EC%8A%A4-%EB%B0%B0%EB%9D%BC%EB%A5%BC-%EB%B0%B0%EB%9D%BC%EC%95%B1%EC%9C%BC%EB%A1%9C/id6742874436",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/73/36/11/73361146-01e8-fc68-cc95-3dc43c5cc39a/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "baskin robbins 배라 베스킨라빈스 baskinrobbins 베라 베스킨 배스킨",
     "group": "cafe"
   },
   {
     "id": "1473428031",
     "name": "메가MGC커피",
-    "original": "메가MGC커피",
-    "source": "https://apps.apple.com/kr/app/%EB%A9%94%EA%B0%80mgc%EC%BB%A4%ED%94%BC/id1473428031",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/31/d6/6a31d670-d28a-7ce7-9197-d52b8c3892cd/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "mega coffee 메가커피 megacoffee mgc 메가엠지씨커피",
     "group": "cafe"
   },
   {
     "id": "573144133",
     "name": "CU",
-    "original": "포켓CU",
-    "source": "https://apps.apple.com/kr/app/%ED%8F%AC%EC%BC%93cu/id573144133",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/40/e0/ff40e069-56b2-2738-f398-a677edd8ed15/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "씨유 cu 포켓씨유 포켓cu pocketcu",
     "group": "market"
   },
   {
     "id": "464243977",
     "name": "교보문고",
-    "original": "교보문고",
-    "source": "https://apps.apple.com/kr/app/%EA%B5%90%EB%B3%B4%EB%AC%B8%EA%B3%A0/id464243977",
-    "category": "6018",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/67/16/856716c1-165d-4a31-c211-95523c4d941f/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/200x200bb.png",
     "aliases": "kyobo kyobobook 교보",
     "group": "culture"
   },
   {
     "id": "730814188",
     "name": "유니클로",
-    "original": "유니클로 UNIQLO - 쇼핑",
-    "source": "https://apps.apple.com/kr/app/%EC%9C%A0%EB%8B%88%ED%81%B4%EB%A1%9C-uniqlo-%EC%87%BC%ED%95%91/id730814188",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/17/3e/ca173e61-9f6e-bd33-0c21-114a0f5f093c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "uniqlo",
     "group": "shopping"
   },
   {
     "id": "1095459556",
     "name": "나이키",
-    "original": "나이키",
-    "source": "https://apps.apple.com/kr/app/%EB%82%98%EC%9D%B4%ED%82%A4/id1095459556",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/27/ad/1c27adcb-c7b5-64e2-014f-a68bd5d657f7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "nike",
     "group": "shopping"
   },
   {
     "id": "1080244833",
     "name": "컬리",
-    "original": "컬리 - 마켓컬리, 뷰티컬리",
-    "source": "https://apps.apple.com/kr/app/%EC%BB%AC%EB%A6%AC-%EB%A7%88%EC%BC%93%EC%BB%AC%EB%A6%AC-%EB%B7%B0%ED%8B%B0%EC%BB%AC%EB%A6%AC/id1080244833",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/e4/76/b8e47628-73a4-530d-fdd6-f38d11ad2330/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/200x200bb.png",
     "aliases": "kurly 마켓컬리 marketkurly 뷰티컬리",
     "group": "market"
   },
   {
     "id": "6738896323",
     "name": "CGV",
-    "original": "CGV",
-    "source": "https://apps.apple.com/kr/app/cgv/id6738896323",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/f5/e2/edf5e29e-7ddb-07be-2f2c-9516155fb170/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
     "aliases": "씨지브이 cgv 시지브이 씨지비",
     "group": "culture"
   },
   {
     "id": "1070715498",
     "name": "다이소",
-    "original": "다이소몰",
-    "source": "https://apps.apple.com/kr/app/%EB%8B%A4%EC%9D%B4%EC%86%8C%EB%AA%B0/id1070715498",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/d5/06/70d506be-9389-b6b0-9edc-60ca1f417321/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
     "aliases": "daiso 다이소몰 daisomall",
     "group": "shopping"
   },
   {
     "id": "1129166701",
     "name": "이디야커피",
-    "original": "이디야멤버스",
-    "source": "https://apps.apple.com/kr/app/%EC%9D%B4%EB%94%94%EC%95%BC%EB%A9%A4%EB%B2%84%EC%8A%A4/id1129166701",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/c8/ed/c5c8ed15-a2b6-80a7-97a0-9df6718cb51d/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "ediya 이디야 이디야멤버스 ediyacoffee",
     "group": "cafe"
   },
   {
     "id": "6744308615",
     "name": "우지커피",
-    "original": "우지커피",
-    "source": "https://apps.apple.com/kr/app/%EC%9A%B0%EC%A7%80%EC%BB%A4%ED%94%BC/id6744308615",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/6f/e0/176fe083-3168-488b-c477-5ee716b84e14/oozy_coffee_appicon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
     "aliases": "oozy oozycoffee",
     "group": "cafe"
   },
   {
     "id": "1452164827",
     "name": "이케아",
-    "original": "IKEA",
-    "source": "https://apps.apple.com/kr/app/ikea/id1452164827",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/dc/a9/72dca9aa-c1ce-b577-da32-d13059cd8b44/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
     "aliases": "ikea",
     "group": "life"
   },
   {
     "id": "387363739",
     "name": "CJ ONE",
-    "original": "CJ ONE",
-    "source": "https://apps.apple.com/kr/app/cj-one/id387363739",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/03/5c/db/035cdbd1-f4ad-b9a2-fb27-a242653cd3cd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "씨제이원 cjone 씨제이 씨제이원포인트",
     "group": "points"
   },
   {
     "id": "376313183",
     "name": "해피포인트",
-    "original": "해피포인트",
-    "source": "https://apps.apple.com/kr/app/%ED%95%B4%ED%94%BC%ED%8F%AC%EC%9D%B8%ED%8A%B8/id376313183",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/4f/a3/b84fa352-374e-b5e2-d46c-92b22244f70d/AppIcon_Live-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "happy point happypoint 해피포인트카드 spc",
     "group": "points"
   },
   {
     "id": "6471039130",
     "name": "팀홀튼",
-    "original": "팀홀튼",
-    "source": "https://apps.apple.com/kr/app/%ED%8C%80%ED%99%80%ED%8A%BC/id6471039130",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/b9/c9/adb9c980-25d8-7c01-a0ad-ec08d391e33f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "timhortons tim hortons 팀홀턴",
     "group": "cafe"
   },
   {
     "id": "1017567032",
     "name": "버거킹",
-    "original": "버거킹 - 햄버거 킹오더·딜리버리",
-    "source": "https://apps.apple.com/kr/app/%EB%B2%84%EA%B1%B0%ED%82%B9-%ED%96%84%EB%B2%84%EA%B1%B0-%ED%82%B9%EC%98%A4%EB%8D%94-%EB%94%9C%EB%A6%AC%EB%B2%84%EB%A6%AC/id1017567032",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/7d/29/ac7d297d-c595-427f-7766-cb784216e412/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
     "aliases": "burger king burgerking 킹오더",
     "group": "food"
   },
   {
     "id": "6443870180",
     "name": "뚜레쥬르",
-    "original": "뚜레쥬르",
-    "source": "https://apps.apple.com/kr/app/%EB%9A%9C%EB%A0%88%EC%A5%AC%EB%A5%B4/id6443870180",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/97/bb/3697bb0c-456e-2b52-bddc-a4ff9af38d32/AppIcon_2-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
     "aliases": "tous les jours touslesjours 뚜레주르 뚜쥬",
     "group": "cafe"
   },
   {
     "id": "1266591536",
     "name": "아디다스",
-    "original": "아디다스: 스포츠 신발과 의류를 위한 쇼핑 앱",
-    "source": "https://apps.apple.com/kr/app/%EC%95%84%EB%94%94%EB%8B%A4%EC%8A%A4-%EC%8A%A4%ED%8F%AC%EC%B8%A0-%EC%8B%A0%EB%B0%9C%EA%B3%BC-%EC%9D%98%EB%A5%98%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%87%BC%ED%95%91-%EC%95%B1/id1266591536",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0b/4c/2c/0b4c2ce6-6838-9a90-80be-fdce0909beb5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "adidas",
     "group": "shopping"
   },
   {
     "id": "6740256361",
     "name": "BHC",
-    "original": "bhc 치킨 - Tasty, Crispy, Juicy!",
-    "source": "https://apps.apple.com/kr/app/bhc-%EC%B9%98%ED%82%A8-tasty-crispy-juicy/id6740256361",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/7e/64/737e64d1-a3d6-f6af-c064-67a79bbd3e3b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
     "aliases": "bhc 비에이치씨 비에이치시 bhc치킨",
     "group": "food"
   },
   {
     "id": "1660491555",
     "name": "처갓집양념치킨",
-    "original": "처갓집양념치킨",
-    "source": "https://apps.apple.com/kr/app/%EC%B2%98%EA%B0%93%EC%A7%91%EC%96%91%EB%85%90%EC%B9%98%ED%82%A8/id1660491555",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cb/c6/1a/cbc61aee-5e9d-2a68-c552-4730a5163604/CheogajipAppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
     "aliases": "처갓집 처갓집치킨",
     "group": "food"
   },
   {
     "id": "1071031131",
     "name": "오렌즈",
-    "original": "오렌즈",
-    "source": "https://apps.apple.com/kr/app/%EC%98%A4%EB%A0%8C%EC%A6%88/id1071031131",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/ab/e6/ffabe685-69e6-3177-bbcc-21ee92de29d5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "olens",
     "group": "shopping"
   },
   {
     "id": "1512918989",
     "name": "대한항공",
-    "original": "대한항공 My",
-    "source": "https://apps.apple.com/kr/app/%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-my/id1512918989",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/e8/ff/d0e8ff24-7728-8925-d599-0308ec8931f1/IconStorybook-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "korean air koreanair 스카이패스 skypass",
     "group": "travel"
   },
   {
     "id": "1225957208",
     "name": "투썸플레이스",
-    "original": "투썸하트",
-    "source": "https://apps.apple.com/kr/app/%ED%88%AC%EC%8D%B8%ED%95%98%ED%8A%B8/id1225957208",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/58/93/e558939e-3d8e-2b89-6fdf-a1b66dba6bb2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "twosome 투썸 투썸하트 atwosomeplace twosomeplace",
     "group": "cafe"
   },
   {
     "id": "1477024315",
     "name": "코스트코",
-    "original": "코스트코 홀세일 코리아",
-    "source": "https://apps.apple.com/kr/app/%EC%BD%94%EC%8A%A4%ED%8A%B8%EC%BD%94-%ED%99%80%EC%84%B8%EC%9D%BC-%EC%BD%94%EB%A6%AC%EC%95%84/id1477024315",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/86/9d/d3869d74-c798-58af-d39c-4344b8ee7a1d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "costco 코스트코홀세일",
     "group": "market"
   },
   {
     "id": "451095024",
     "name": "KT 멤버십",
-    "original": "KT 멤버십",
-    "source": "https://apps.apple.com/kr/app/kt-%EB%A9%A4%EB%B2%84%EC%8B%AD/id451095024",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/c0/33/9ec03390-f0d8-b15c-c352-71aa77cfff32/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "kt 케이티 케이티멤버십 kt멤버쉽",
     "group": "points"
   },
   {
     "id": "1516736468",
     "name": "써브웨이",
-    "original": "써브웨이",
-    "source": "https://apps.apple.com/kr/app/%EC%8D%A8%EB%B8%8C%EC%9B%A8%EC%9D%B4/id1516736468",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/db/c1/db/dbc1dbde-52e8-3332-475b-dd6bc34c8b72/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "subway 서브웨이 썹웨이",
     "group": "food"
   },
   {
     "id": "397728319",
     "name": "이마트",
-    "original": "이마트 - 매장쇼핑 전 필수!",
-    "source": "https://apps.apple.com/kr/app/%EC%9D%B4%EB%A7%88%ED%8A%B8-%EB%A7%A4%EC%9E%A5%EC%87%BC%ED%95%91-%EC%A0%84-%ED%95%84%EC%88%98/id397728319",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/6b/18/476b18d1-78d8-0826-5ba3-58fd2e5e81eb/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.jpeg/200x200bb.png",
     "aliases": "emart e-mart",
     "group": "market"
   },
   {
     "id": "473250588",
     "name": "L.POINT",
-    "original": "L.POINT with L.PAY",
-    "source": "https://apps.apple.com/kr/app/l-point-with-l-pay/id473250588",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8d/e3/19/8de31905-012e-92a0-eb22-71e232a85a21/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "엘포인트 lpoint 엘페이 lpay l.pay",
     "group": "points"
   },
   {
     "id": "410254248",
     "name": "아웃백",
-    "original": "아웃백 - OUTBACK",
-    "source": "https://apps.apple.com/kr/app/%EC%95%84%EC%9B%83%EB%B0%B1-outback/id410254248",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/35/da/b435da95-8f97-1cc8-f1f0-ba5297319046/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
     "aliases": "outback 아웃백스테이크하우스",
     "group": "food"
   },
   {
     "id": "1557809323",
     "name": "공차",
-    "original": "공차 멤버십",
-    "source": "https://apps.apple.com/kr/app/%EA%B3%B5%EC%B0%A8-%EB%A9%A4%EB%B2%84%EC%8B%AD/id1557809323",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/6a/25/d86a2548-e22e-f7b3-8aaf-f88d683f1901/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
     "aliases": "gongcha gong cha",
     "group": "cafe"
   },
   {
     "id": "1017265117",
     "name": "폴 바셋",
-    "original": "Paul Bassett Crown Order",
-    "source": "https://apps.apple.com/kr/app/paul-bassett-crown-order/id1017265117",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/f8/1f/05f81ff4-101b-4ba5-1142-4a0f4c875717/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "paulbassett paul bassett 폴바셋 폴바세트",
     "group": "cafe"
   },
   {
     "id": "464205249",
     "name": "T 멤버십",
-    "original": "T 멤버십",
-    "source": "https://apps.apple.com/kr/app/t-%EB%A9%A4%EB%B2%84%EC%8B%AD/id464205249",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/7b/8b/c07b8bf0-4946-82e6-0b7a-40ba355a840c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "skt t멤버십 티멤버십 티멤버쉽 에스케이텔레콤 sk텔레콤",
     "group": "points"
   },
   {
     "id": "360051536",
     "name": "예스24",
-    "original": "예스24 도서 서점",
-    "source": "https://apps.apple.com/kr/app/%EC%98%88%EC%8A%A424-%EB%8F%84%EC%84%9C-%EC%84%9C%EC%A0%90/id360051536",
-    "category": "6018",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d5/44/57/d54457c5-7c92-5cf3-2ffa-fd62c0c07743/AppIcon_defult-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "yes24 예스이십사",
     "group": "culture"
   },
   {
     "id": "397938216",
     "name": "11번가",
-    "original": "11번가",
-    "source": "https://apps.apple.com/kr/app/11%EB%B2%88%EA%B0%80/id397938216",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/01/05/310105cb-41c5-2776-fbc7-1cb50dfd3d08/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
     "aliases": "11st 십일번가",
     "group": "shopping"
   },
   {
     "id": "789634744",
     "name": "29CM",
-    "original": "29CM",
-    "source": "https://apps.apple.com/kr/app/29cm/id789634744",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/db/3e/7fdb3e2b-66d4-6d43-36f0-bcd588a47545/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "29cm 이십구센티미터 이십구센티",
     "group": "shopping"
   },
   {
     "id": "1456217076",
     "name": "9.81파크",
-    "original": "9.81 PARK",
-    "source": "https://apps.apple.com/kr/app/9-81-park/id1456217076",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/13/d0/5013d0fc-f9dd-dab0-f865-24b06e15f617/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "981파크 981park 구팔일파크",
     "group": "culture"
   },
   {
     "id": "1622149150",
     "name": "ABC마트",
-    "original": "ABC-MART",
-    "source": "https://apps.apple.com/kr/app/abc-mart/id1622149150",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/6d/95/ce6d9530-7353-dc69-c273-f8664ebcca3b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "abcmart abc-mart 에이비씨마트",
     "group": "shopping"
   },
   {
     "id": "6463020512",
     "name": "BBQ",
-    "original": "BBQ 치킨",
-    "source": "https://apps.apple.com/kr/app/bbq-%EC%B9%98%ED%82%A8/id6463020512",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9d/4f/46/9d4f467a-76a6-a492-1f37-f7bb78033d87/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/200x200bb.png",
     "aliases": "bbq 비비큐 비비큐치킨 bbq치킨",
     "group": "food"
   },
   {
     "id": "366509410",
     "name": "CJ온스타일",
-    "original": "CJ온스타일",
-    "source": "https://apps.apple.com/kr/app/cj%EC%98%A8%EC%8A%A4%ED%83%80%EC%9D%BC/id366509410",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/3d/9f/4b3d9f1c-28e7-b3c3-c794-e89879ffb391/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "cjonstyle 씨제이온스타일",
     "group": "shopping"
   },
   {
     "id": "1516774853",
     "name": "EQL",
-    "original": "EQL",
-    "source": "https://apps.apple.com/kr/app/eql/id1516774853",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/21/2b/61/212b61d7-0a43-3999-bf0f-b0560fbdf0d8/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "eql 이큐엘",
     "group": "shopping"
   },
   {
     "id": "6751717648",
     "name": "F45",
-    "original": "F45 - Korea (new)",
-    "source": "https://apps.apple.com/kr/app/f45-korea-new/id6751717648",
-    "category": "6013",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/71/fc/ef/71fcefbe-0757-9ea0-c302-7cc5732b5aee/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "f45 에프포티파이브",
     "group": "life"
   },
   {
     "id": "426644449",
     "name": "GS25",
-    "original": "우리동네GS (GS25, GS더프레시, 와인25플러스)",
-    "source": "https://apps.apple.com/kr/app/%EC%9A%B0%EB%A6%AC%EB%8F%99%EB%84%A4gs-gs25-gs%EB%8D%94%ED%94%84%EB%A0%88%EC%8B%9C-%EC%99%80%EC%9D%B825%ED%94%8C%EB%9F%AC%EC%8A%A4/id426644449",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/0e/1d/5f0e1da8-846f-43f8-257c-581db5beeae3/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "지에스 우리동네GS gs25 지에스25 지에스이십오 gs더프레시 우리동네지에스",
     "group": "market"
   },
   {
     "id": "834465911",
     "name": "H&M",
-    "original": "H&M",
-    "source": "https://apps.apple.com/kr/app/h-m/id834465911",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/a7/72/4ca7728d-df4e-a503-f1a7-0341d56a6574/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/200x200bb.png",
     "aliases": "h&m hm 에이치앤엠",
     "group": "shopping"
   },
   {
     "id": "1255799839",
     "name": "KFC",
-    "original": "KFC Korea",
-    "source": "https://apps.apple.com/kr/app/kfc-korea/id1255799839",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/87/98/d3/8798d305-3f9e-8f9b-e5ed-bf1b2977955b/AppIconDooms-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "kfc 케이에프씨",
     "group": "food"
   },
   {
     "id": "705758824",
     "name": "LF몰",
-    "original": "LFmall",
-    "source": "https://apps.apple.com/kr/app/lfmall/id705758824",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d3/d6/f3/d3d6f36d-ade6-899d-2793-29a82c23d9dd/AppIcon-Distribution-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "lfmall 엘에프몰",
     "group": "shopping"
   },
   {
     "id": "1561079401",
     "name": "LG전자",
-    "original": "LG전자 LGE.COM",
-    "source": "https://apps.apple.com/kr/app/lg%EC%A0%84%EC%9E%90-lge-com/id1561079401",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/2c/54/0d2c5417-1d5b-882b-61de-f75bf34c0e95/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "lge lgelectronics 엘지전자",
     "group": "life"
   },
   {
     "id": "1350286957",
     "name": "SRT",
-    "original": "SRT - 수서고속철도",
-    "source": "https://apps.apple.com/kr/app/srt-%EC%88%98%EC%84%9C%EA%B3%A0%EC%86%8D%EC%B2%A0%EB%8F%84/id1350286957",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/f3/77/6cf377b7-6765-c4b2-23b8-346563c868b7/AppIcon_1-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "srt 에스알티 수서고속철도",
     "group": "travel"
   },
   {
     "id": "1020223989",
     "name": "SSF샵",
-    "original": "SSF SHOP",
-    "source": "https://apps.apple.com/kr/app/ssf-shop/id1020223989",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/b9/c4/6bb9c4cc-3d5e-0208-d0ec-e00cdbf89cda/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
     "aliases": "ssfshop 에스에스에프샵",
     "group": "shopping"
   },
   {
     "id": "786135420",
     "name": "SSG.COM",
-    "original": "SSG.COM - 쓱닷컴",
-    "source": "https://apps.apple.com/kr/app/ssg-com-%EC%93%B1%EB%8B%B7%EC%BB%B4/id786135420",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/b6/cf/b8b6cfde-b09d-ebc3-6861-f736879955e0/AppIcon-SSG-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
     "aliases": "ssg 쓱 쓱닷컴 ssgcom",
     "group": "shopping"
   },
   {
     "id": "945578864",
     "name": "U+one",
-    "original": "U+one-요금/가입/로밍/멤버십",
-    "source": "https://apps.apple.com/kr/app/u-one-%EC%9A%94%EA%B8%88-%EA%B0%80%EC%9E%85-%EB%A1%9C%EB%B0%8D-%EB%A9%A4%EB%B2%84%EC%8B%AD/id945578864",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/39/8c/60/398c60de-a30e-52d6-98d5-daaa3ab83b16/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/200x200bb.png",
     "aliases": "유플러스 유플러스원 유플 LG유플러스 엘지유플러스 lgu+ lguplus uplus",
     "group": "points"
   },
   {
     "id": "968266068",
     "name": "W컨셉",
-    "original": "W컨셉 (더블유컨셉)",
-    "source": "https://apps.apple.com/kr/app/w%EC%BB%A8%EC%85%89-%EB%8D%94%EB%B8%94%EC%9C%A0%EC%BB%A8%EC%85%89/id968266068",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/18/1b/01181b7b-94de-77e5-5e41-f996337ce8e6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "wconcept 더블유컨셉",
     "group": "shopping"
   },
   {
     "id": "1468250139",
     "name": "게토",
-    "original": "게토(geto) - PC방 게이머 필수 앱",
-    "source": "https://apps.apple.com/kr/app/%EA%B2%8C%ED%86%A0-geto-pc%EB%B0%A9-%EA%B2%8C%EC%9D%B4%EB%A8%B8-%ED%95%84%EC%88%98-%EC%95%B1/id1468250139",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/dd/ed/cbdded57-f3d3-07da-a2df-2353a0f4047e/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "geto 피시방 pc방",
     "group": "culture"
   },
   {
     "id": "1540029579",
     "name": "교촌치킨",
-    "original": "교촌치킨",
-    "source": "https://apps.apple.com/kr/app/%EA%B5%90%EC%B4%8C%EC%B9%98%ED%82%A8/id1540029579",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/40/ae/55/40ae557a-0aed-c6e4-7ceb-10c43699c542/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/200x200bb.png",
     "aliases": "kyochon 교촌",
     "group": "food"
   },
   {
     "id": "483332543",
     "name": "국립중앙도서관",
-    "original": "국립중앙도서관",
-    "source": "https://apps.apple.com/kr/app/%EA%B5%AD%EB%A6%BD%EC%A4%91%EC%95%99%EB%8F%84%EC%84%9C%EA%B4%80/id483332543",
-    "category": "6018",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/db/14/3fdb149a-c10a-b967-9989-b2d461f2493d/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/200x200bb.png",
     "aliases": "국중도 national library korea",
     "group": "culture"
   },
   {
     "id": "995150111",
     "name": "국회도서관",
-    "original": "국회도서관",
-    "source": "https://apps.apple.com/kr/app/%EA%B5%AD%ED%9A%8C%EB%8F%84%EC%84%9C%EA%B4%80/id995150111",
-    "category": "6018",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/e7/aa/a2e7aa84-d937-4e19-bb1d-95ce87a5bb62/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
     "aliases": "국회 nationalassemblylibrary",
     "group": "culture"
   },
   {
     "id": "6444176130",
     "name": "굽네치킨",
-    "original": "굽네",
-    "source": "https://apps.apple.com/kr/app/%EA%B5%BD%EB%84%A4/id6444176130",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/81/84/1d8184ea-7ac9-74e8-6505-40763c43eea0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "굽네 goobne",
     "group": "food"
   },
   {
     "id": "1541274219",
     "name": "네네치킨",
-    "original": "네네치킨",
-    "source": "https://apps.apple.com/kr/app/%EB%84%A4%EB%84%A4%EC%B9%98%ED%82%A8/id1541274219",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/7f/49/397f49d5-3bab-000a-a406-7ce82a1f33e3/AppIcon-1-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "네네 nenechicken",
     "group": "food"
   },
   {
     "id": "1609639566",
     "name": "네스프레소",
-    "original": "네스프레소",
-    "source": "https://apps.apple.com/kr/app/%EB%84%A4%EC%8A%A4%ED%94%84%EB%A0%88%EC%86%8C/id1609639566",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/70/dc/1a70dcf0-96d9-af48-8b1f-0da04c270d45/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
     "aliases": "nespresso",
     "group": "cafe"
   },
   {
     "id": "1576782382",
     "name": "노브랜드버거",
-    "original": "노브랜드버거",
-    "source": "https://apps.apple.com/kr/app/%EB%85%B8%EB%B8%8C%EB%9E%9C%EB%93%9C%EB%B2%84%EA%B1%B0/id1576782382",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/31/74/b8317477-81e0-6bca-d645-b72233dd3102/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "nobrandburger nbb",
     "group": "food"
   },
   {
     "id": "6760438047",
     "name": "다비치",
-    "original": "다비치마켓 - 눈이 먼저 찾는 마켓",
-    "source": "https://apps.apple.com/kr/app/%EB%8B%A4%EB%B9%84%EC%B9%98%EB%A7%88%EC%BC%93-%EB%88%88%EC%9D%B4-%EB%A8%BC%EC%A0%80-%EC%B0%BE%EB%8A%94-%EB%A7%88%EC%BC%93/id6760438047",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/ba/62/aaba624e-4112-3cf1-b54e-b5f47a9c3ff9/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "다비치안경 다비치마켓 davich",
     "group": "shopping"
   },
   {
     "id": "6822975626",
     "name": "다운타우너",
-    "original": "다운타우너",
-    "source": "https://apps.apple.com/kr/app/%EB%8B%A4%EC%9A%B4%ED%83%80%EC%9A%B0%EB%84%88/id6822975626",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/97/80/239780a0-0a8a-9082-726f-486edccae740/DowntownerAppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
     "aliases": "downtowner",
     "group": "food"
   },
   {
     "id": "1195530295",
     "name": "다짐",
-    "original": "다짐(多Gym) - 헬스장·PT·필라테스 최저가 앱",
-    "source": "https://apps.apple.com/kr/app/%EB%8B%A4%EC%A7%90-%E5%A4%9Agym-%ED%97%AC%EC%8A%A4%EC%9E%A5-pt-%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-%EC%B5%9C%EC%A0%80%EA%B0%80-%EC%95%B1/id1195530295",
-    "category": "6013",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/af/45/cbaf4565-b637-47d1-c0b2-63ec2980cf49/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
     "aliases": "다gym 헬스장",
     "group": "life"
   },
   {
     "id": "1631064511",
     "name": "더벤티",
-    "original": "더벤티 - 더벤티 멤버십",
-    "source": "https://apps.apple.com/kr/app/%EB%8D%94%EB%B2%A4%ED%8B%B0-%EB%8D%94%EB%B2%A4%ED%8B%B0-%EB%A9%A4%EB%B2%84%EC%8B%AD/id1631064511",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/4b/7b/9d4b7b24-9858-b911-1160-4af493bf0a91/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
     "aliases": "theventi",
     "group": "cafe"
   },
   {
     "id": "6754832827",
     "name": "더클라임",
-    "original": "더 클라임 라이프",
-    "source": "https://apps.apple.com/kr/app/%EB%8D%94-%ED%81%B4%EB%9D%BC%EC%9E%84-%EB%9D%BC%EC%9D%B4%ED%94%84/id6754832827",
-    "category": "6013",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/bc/50/91bc503c-6145-2766-bc39-94128a767fd9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "theclimb 클라이밍",
     "group": "life"
   },
   {
     "id": "1067693191",
     "name": "더현대",
-    "original": "더현대Hi",
-    "source": "https://apps.apple.com/kr/app/%EB%8D%94%ED%98%84%EB%8C%80hi/id1067693191",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/47/ab/7d47abd5-2132-ecbb-aa4f-90946f06784f/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/200x200bb.png",
     "aliases": "더현대hi 현대백화점 thehyundai",
     "group": "shopping"
   },
   {
     "id": "1286370741",
     "name": "데일리샷",
-    "original": "데일리샷 - 위스키·와인·맥주 주류 스마트오더 앱",
-    "source": "https://apps.apple.com/kr/app/%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%83%B7-%EC%9C%84%EC%8A%A4%ED%82%A4-%EC%99%80%EC%9D%B8-%EB%A7%A5%EC%A3%BC-%EC%A3%BC%EB%A5%98-%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%98%A4%EB%8D%94-%EC%95%B1/id1286370741",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/b2/10/9fb210f0-d4db-dede-a1b5-8239c5a23531/defaultAppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/200x200bb.png",
     "aliases": "dailyshot",
     "group": "market"
   },
   {
     "id": "1662737505",
     "name": "도도 포인트",
-    "original": "도도 포인트",
-    "source": "https://apps.apple.com/kr/app/%EB%8F%84%EB%8F%84-%ED%8F%AC%EC%9D%B8%ED%8A%B8/id1662737505",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/9a/c7/e69ac709-814b-d706-de1c-a6adf790fafe/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "도도포인트 dodopoint",
     "group": "points"
   },
   {
     "id": "371008429",
     "name": "도미노피자",
-    "original": "도미노피자 - Domino's Pizza",
-    "source": "https://apps.apple.com/kr/app/%EB%8F%84%EB%AF%B8%EB%85%B8%ED%94%BC%EC%9E%90-dominos-pizza/id371008429",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bf/9d/4e/bf9d4e2c-81b0-3034-3b24-92520767a5a3/AppIcon-0-0-1x_U007emarketing-0-3-0-0-85-220.png/200x200bb.png",
     "aliases": "도미노 dominos domino's dominospizza",
     "group": "food"
   },
   {
     "id": "1313147771",
     "name": "도쿄디즈니리조트",
-    "original": "Tokyo Disney Resort App",
-    "source": "https://apps.apple.com/kr/app/tokyo-disney-resort-app/id1313147771",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e6/3a/db/e63adbfc-ad68-3ebc-433f-0851411e27c7/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "tokyodisneyresort 도쿄디즈니랜드 도쿄디즈니씨",
     "group": "culture"
   },
   {
     "id": "1611306390",
     "name": "디저트39",
-    "original": "DESSERT39",
-    "source": "https://apps.apple.com/kr/app/dessert39/id1611306390",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/04/a2/a304a2f3-85a6-29cd-7e07-34d0dd900333/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "dessert39 디저트삼십구",
     "group": "cafe"
   },
   {
     "id": "6471373949",
     "name": "뚜쥬루",
-    "original": "뚜쥬루",
-    "source": "https://apps.apple.com/kr/app/%EB%9A%9C%EC%A5%AC%EB%A3%A8/id6471373949",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/32/49/19/324919d6-deb1-064e-5508-134d5b7ca61d/AppIcon-1x_U007emarketing-0-10-0-85-220-0.png/200x200bb.png",
     "aliases": "뚜주루",
     "group": "cafe"
   },
   {
     "id": "6761515266",
     "name": "랄프 로렌",
-    "original": "Ralph Lauren- 랄프 로렌 앱",
-    "source": "https://apps.apple.com/kr/app/ralph-lauren-%EB%9E%84%ED%94%84-%EB%A1%9C%EB%A0%8C-%EC%95%B1/id6761515266",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/8f/f2/af8ff2aa-fcaa-6509-a686-0eced21263bc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "ralphlauren 폴로 랄프로렌 polo",
     "group": "shopping"
   },
   {
     "id": "1612012561",
     "name": "레드버튼",
-    "original": "레드버튼 - 보드게임 카페 멤버십",
-    "source": "https://apps.apple.com/kr/app/%EB%A0%88%EB%93%9C%EB%B2%84%ED%8A%BC-%EB%B3%B4%EB%93%9C%EA%B2%8C%EC%9E%84-%EC%B9%B4%ED%8E%98-%EB%A9%A4%EB%B2%84%EC%8B%AD/id1612012561",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/f8/cb/7af8cb58-0241-b873-0f16-5316c0fc480c/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "redbutton 보드게임",
     "group": "culture"
   },
   {
     "id": "6744803831",
     "name": "렌즈미",
-    "original": "렌즈미",
-    "source": "https://apps.apple.com/kr/app/%EB%A0%8C%EC%A6%88%EB%AF%B8/id6744803831",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/7b/a8/917ba830-2f2e-e6e3-7ab8-78c6b7e10c02/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/200x200bb.png",
     "aliases": "lensme",
     "group": "shopping"
   },
   {
     "id": "457792991",
     "name": "롯데렌터카",
-    "original": "롯데렌터카 G car - 그린카의 새 이름",
-    "source": "https://apps.apple.com/kr/app/%EB%A1%AF%EB%8D%B0%EB%A0%8C%ED%84%B0%EC%B9%B4-g-car-%EA%B7%B8%EB%A6%B0%EC%B9%B4%EC%9D%98-%EC%83%88-%EC%9D%B4%EB%A6%84/id457792991",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/0b/91/240b9103-1ca8-562b-6ca6-556c293527ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "lotterentacar 그린카 gcar 지카",
     "group": "travel"
   },
   {
     "id": "987435592",
     "name": "롯데마트",
-    "original": "롯데마트GO",
-    "source": "https://apps.apple.com/kr/app/%EB%A1%AF%EB%8D%B0%EB%A7%88%ED%8A%B8go/id987435592",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3c/e4/ef/3ce4ef84-2e1f-d276-378b-1aac6852dabd/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
     "aliases": "lottemart 롯데마트go",
     "group": "market"
   },
   {
     "id": "785952884",
     "name": "롯데백화점",
-    "original": "롯데백화점",
-    "source": "https://apps.apple.com/kr/app/%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90/id785952884",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e3/0c/35/e30c3503-83d9-1f0e-201a-cfcd8da3f9c4/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "lottedepartmentstore 롯백",
     "group": "shopping"
   },
   {
     "id": "902962633",
     "name": "롯데백화점몰",
-    "original": "롯데백화점몰",
-    "source": "https://apps.apple.com/kr/app/%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90%EB%AA%B0/id902962633",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/f4/76/0ef47604-d87f-fa38-90e0-df6e9c7c4500/AppIcon-ellotte-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
     "aliases": "롯백몰",
     "group": "shopping"
   },
   {
     "id": "601280722",
     "name": "롯데시네마",
-    "original": "롯데시네마",
-    "source": "https://apps.apple.com/kr/app/%EB%A1%AF%EB%8D%B0%EC%8B%9C%EB%84%A4%EB%A7%88/id601280722",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/70/60/2870601c-3682-459e-a709-b337e5ca4548/AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/200x200bb.png",
     "aliases": "lottecinema 롯시",
     "group": "culture"
   },
   {
     "id": "6744043800",
     "name": "롯데월드",
-    "original": "롯데월드 어드벤처",
-    "source": "https://apps.apple.com/kr/app/%EB%A1%AF%EB%8D%B0%EC%9B%94%EB%93%9C-%EC%96%B4%EB%93%9C%EB%B2%A4%EC%B2%98/id6744043800",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/7c/97/d07c9708-e36d-0a83-92c9-b435ce17f319/AppIcon-0-0-1x_U007emarketing-0-7-85-220.png/200x200bb.png",
     "aliases": "lotteworld 롯데월드어드벤처",
     "group": "culture"
   },
   {
     "id": "939521328",
     "name": "롯데잇츠",
-    "original": "롯데잇츠  Lotteeatz",
-    "source": "https://apps.apple.com/kr/app/%EB%A1%AF%EB%8D%B0%EC%9E%87%EC%B8%A0-lotteeatz/id939521328",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/c4/4e/b6c44e89-ef43-2d48-dafa-fe542d8d3b20/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "lotteeatz 롯데리아 lotteria",
     "group": "food"
   },
   {
     "id": "503522370",
     "name": "롯데하이마트",
-    "original": "롯데하이마트",
-    "source": "https://apps.apple.com/kr/app/%EB%A1%AF%EB%8D%B0%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8/id503522370",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/01/0c/16010cf9-d0d0-8df7-d655-9a1413e22468/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "lottehimart 하이마트 himart",
     "group": "life"
   },
   {
     "id": "1063239345",
     "name": "롯데호텔앤리조트",
-    "original": "롯데호텔앤리조트",
-    "source": "https://apps.apple.com/kr/app/%EB%A1%AF%EB%8D%B0%ED%98%B8%ED%85%94%EC%95%A4%EB%A6%AC%EC%A1%B0%ED%8A%B8/id1063239345",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/23/ae/1d23ae2a-a839-0522-0f0c-a0e4d9ad9d6b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "롯데호텔 lottehotel",
     "group": "travel"
   },
   {
     "id": "373282826",
     "name": "마시모두띠",
-    "original": "Massimo Dutti: 아웃핏 스토어",
-    "source": "https://apps.apple.com/kr/app/massimo-dutti-%EC%95%84%EC%9B%83%ED%95%8F-%EC%8A%A4%ED%86%A0%EC%96%B4/id373282826",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/27/d6/9127d60d-3c44-0576-be79-f685c7bbaccb/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/200x200bb.png",
     "aliases": "massimodutti",
     "group": "shopping"
   },
   {
     "id": "6475806498",
     "name": "맘스터치",
-    "original": "맘스터치",
-    "source": "https://apps.apple.com/kr/app/%EB%A7%98%EC%8A%A4%ED%84%B0%EC%B9%98/id6475806498",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/72/87/6372870a-a48a-95e4-7368-3e775242f81d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "momstouch mom'stouch",
     "group": "food"
   },
   {
     "id": "976523892",
     "name": "매드포갈릭",
-    "original": "매드포갈릭 – Mad for Garlic",
-    "source": "https://apps.apple.com/kr/app/%EB%A7%A4%EB%93%9C%ED%8F%AC%EA%B0%88%EB%A6%AD-mad-for-garlic/id976523892",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/11/9e/d4/119ed43c-1fcd-1340-605c-5421d3bd40ed/AppIcon-0-0-1x_U007emarketing-0-3-0-85-220.png/200x200bb.png",
     "aliases": "madforgarlic",
     "group": "food"
   },
   {
     "id": "1486263787",
     "name": "매머드커피",
-    "original": "매머드오더",
-    "source": "https://apps.apple.com/kr/app/%EB%A7%A4%EB%A8%B8%EB%93%9C%EC%98%A4%EB%8D%94/id1486263787",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/45/d2/08/45d20865-6545-aacd-8430-d85927ede056/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
     "aliases": "매머드오더 매머드 mammothcoffee mmth",
     "group": "cafe"
   },
   {
     "id": "6738944579",
     "name": "매일유업",
-    "original": "매일유업 공식몰",
-    "source": "https://apps.apple.com/kr/app/%EB%A7%A4%EC%9D%BC%EC%9C%A0%EC%97%85-%EA%B3%B5%EC%8B%9D%EB%AA%B0/id6738944579",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/ce/36/d2ce367f-4e75-e260-87c2-cea859f0c5e1/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.jpeg/200x200bb.png",
     "aliases": "maeil 매일우유",
     "group": "market"
   },
   {
     "id": "894443858",
     "name": "메가박스",
-    "original": "MegaBox",
-    "source": "https://apps.apple.com/kr/app/megabox/id894443858",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7c/45/c8/7c45c805-a058-8ae8-194d-dcfd9242f57b/app_icon_default-0-0-1x_U007emarketing-0-8-0-85-220.jpeg/200x200bb.png",
     "aliases": "megabox 메박",
     "group": "culture"
   },
   {
     "id": "455004730",
     "name": "메리어트 본보이",
-    "original": "Marriott Bonvoy",
-    "source": "https://apps.apple.com/kr/app/marriott-bonvoy/id455004730",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/95/f2/8895f2a0-e89d-0a0a-e92e-9adbc0913d11/Bonvoy-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/200x200bb.png",
     "aliases": "메리어트본보이 marriott bonvoy 메리어트",
     "group": "travel"
   },
   {
     "id": "1103635576",
     "name": "멜론티켓",
-    "original": "멜론 티켓(Melon Ticket)",
-    "source": "https://apps.apple.com/kr/app/%EB%A9%9C%EB%A1%A0-%ED%8B%B0%EC%BC%93-melon-ticket/id1103635576",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/51/c5/2c51c536-074b-6a9f-7caa-b858e23ac657/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
     "aliases": "melonticket",
     "group": "culture"
   },
   {
     "id": "1003139529",
     "name": "무신사",
-    "original": "온라인 패션 스토어 무신사",
-    "source": "https://apps.apple.com/kr/app/%EC%98%A8%EB%9D%BC%EC%9D%B8-%ED%8C%A8%EC%85%98-%EC%8A%A4%ED%86%A0%EC%96%B4-%EB%AC%B4%EC%8B%A0%EC%82%AC/id1003139529",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/31/4e/c4314ef5-1825-63a7-49ee-2ad41209e5f4/iOS26Appicon-0-0-1x_U007epad-0-1-P3-85-220.png/200x200bb.png",
     "aliases": "musinsa",
     "group": "shopping"
   },
   {
     "id": "6739993593",
     "name": "무인양품",
-    "original": "MUJI KR",
-    "source": "https://apps.apple.com/kr/app/muji-kr/id6739993593",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/83/20/b083205c-a3db-b82b-e9e3-27d25b88a34d/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "muji 무지",
     "group": "life"
   },
   {
     "id": "6738402688",
     "name": "미츠코시",
-    "original": "MITSUKOSHI ISETAN JAPAN",
-    "source": "https://apps.apple.com/kr/app/mitsukoshi-isetan-japan/id6738402688",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/80/88/5d808886-ff59-a0d1-ca99-5fab67987d67/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "mitsukoshi 이세탄 isetan",
     "group": "shopping"
   },
   {
     "id": "1319211939",
     "name": "바나프레소",
-    "original": "바나프레소",
-    "source": "https://apps.apple.com/kr/app/%EB%B0%94%EB%82%98%ED%94%84%EB%A0%88%EC%86%8C/id1319211939",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/e6/9b/6de69bd9-6606-bdf2-7a68-bc9b7e4a2d5c/AppIcon261127-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
     "aliases": "banapresso",
     "group": "cafe"
   },
   {
     "id": "1557408918",
     "name": "바디코디",
-    "original": "바디코디 회원용 - 1등 피트니스 예약 / 입장 관리앱",
-    "source": "https://apps.apple.com/kr/app/%EB%B0%94%EB%94%94%EC%BD%94%EB%94%94-%ED%9A%8C%EC%9B%90%EC%9A%A9-1%EB%93%B1-%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-%EC%98%88%EC%95%BD-%EC%9E%85%EC%9E%A5-%EA%B4%80%EB%A6%AC%EC%95%B1/id1557408918",
-    "category": "6013",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/27/af/a027afa8-503f-1f44-2282-8db5144b6a1b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/200x200bb.png",
     "aliases": "bodycodi",
     "group": "life"
   },
   {
     "id": "6752681348",
     "name": "백억커피",
-    "original": "백억커피",
-    "source": "https://apps.apple.com/kr/app/%EB%B0%B1%EC%96%B5%EC%BB%A4%ED%94%BC/id6752681348",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f8/3b/7d/f83b7d09-84bd-fdae-2db5-be374f966b3a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "100억커피",
     "group": "cafe"
   },
   {
     "id": "1604107805",
     "name": "버핏",
-    "original": "버핏 - 버핏그라운드ㆍ팀버핏ㆍ런포트",
-    "source": "https://apps.apple.com/kr/app/%EB%B2%84%ED%95%8F-%EB%B2%84%ED%95%8F%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C%E3%86%8D%ED%8C%80%EB%B2%84%ED%95%8F%E3%86%8D%EB%9F%B0%ED%8F%AC%ED%8A%B8/id1604107805",
-    "category": "6013",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/c2/9f/06c29fd0-4c16-6f92-a6b0-07bddf13ced5/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
     "aliases": "버핏그라운드 팀버핏 런포트",
     "group": "life"
   },
   {
     "id": "1169325100",
     "name": "본오더",
-    "original": "본오더",
-    "source": "https://apps.apple.com/kr/app/%EB%B3%B8%EC%98%A4%EB%8D%94/id1169325100",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/ef/50/b6ef50a2-db8d-ef40-86cc-5320d4afe5db/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "본죽 본도시락 bonorder",
     "group": "food"
   },
   {
     "id": "1423434541",
     "name": "빽다방",
-    "original": "빽다방",
-    "source": "https://apps.apple.com/kr/app/%EB%B9%BD%EB%8B%A4%EB%B0%A9/id1423434541",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/52/cb/fe/52cbfea6-c2d0-9d58-69ae-bc9ac7f07a73/ThebornAppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
     "aliases": "paikdabang paikscoffee 백다방",
     "group": "cafe"
   },
   {
     "id": "1073826118",
     "name": "상하이 디즈니리조트",
-    "original": "上海迪士尼度假区",
-    "source": "https://apps.apple.com/kr/app/%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E5%BA%A6%E5%81%87%E5%8C%BA/id1073826118",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/23/a7/9d/23a79d1a-ce1b-eb03-6281-7c67163f2589/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/200x200bb.png",
     "aliases": "상하이디즈니리조트 shanghaidisneyresort 상하이디즈니랜드",
     "group": "culture"
   },
   {
     "id": "1565500072",
     "name": "샐러디",
-    "original": "샐러디 - Eat Better, Be Better",
-    "source": "https://apps.apple.com/kr/app/%EC%83%90%EB%9F%AC%EB%94%94-eat-better-be-better/id1565500072",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8a/03/e5/8a03e522-a62e-05f7-2723-616aff9bf5b7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "salady",
     "group": "food"
   },
   {
     "id": "6817645719",
     "name": "샤브올데이",
-    "original": "샤브올데이",
-    "source": "https://apps.apple.com/kr/app/%EC%83%A4%EB%B8%8C%EC%98%AC%EB%8D%B0%EC%9D%B4/id6817645719",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/e9/61/0de961dd-9348-153b-a265-a3eb41a5d0bf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
     "aliases": "shabuallday",
     "group": "food"
   },
   {
     "id": "6743486883",
     "name": "서울도서관",
-    "original": "서울도서관 통합전자책 뷰어 3.0",
-    "source": "https://apps.apple.com/kr/app/%EC%84%9C%EC%9A%B8%EB%8F%84%EC%84%9C%EA%B4%80-%ED%86%B5%ED%95%A9%EC%A0%84%EC%9E%90%EC%B1%85-%EB%B7%B0%EC%96%B4-3-0/id6743486883",
-    "category": "6018",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/86/9a/b4869ad3-b219-53e9-f3a6-2ec57cb8f6b1/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-85-220.png/200x200bb.png",
     "aliases": "seoullibrary",
     "group": "culture"
   },
   {
     "id": "6754139782",
     "name": "설빙",
-    "original": "설빙",
-    "source": "https://apps.apple.com/kr/app/%EC%84%A4%EB%B9%99/id6754139782",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ed/2b/3e/ed2b3e6b-7631-68de-55f1-afed729801a1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
     "aliases": "sulbing",
     "group": "cafe"
   },
   {
     "id": "911744298",
     "name": "성남시립도서관",
-    "original": "성남시립도서관",
-    "source": "https://apps.apple.com/kr/app/%EC%84%B1%EB%82%A8%EC%8B%9C%EB%A6%BD%EB%8F%84%EC%84%9C%EA%B4%80/id911744298",
-    "category": "6018",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/ae/c3/22/aec322bf-8d79-e861-9c76-a9b03f3f79ad/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "성남도서관",
     "group": "culture"
   },
   {
     "id": "1634633788",
     "name": "성심당",
-    "original": "성심당 멤버십",
-    "source": "https://apps.apple.com/kr/app/%EC%84%B1%EC%8B%AC%EB%8B%B9-%EB%A9%A4%EB%B2%84%EC%8B%AD/id1634633788",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e4/15/93/e41593c9-c8a7-ca96-31be-246850c7f482/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "sungsimdang",
     "group": "cafe"
   },
   {
     "id": "1253773772",
     "name": "세븐일레븐",
-    "original": "세븐일레븐",
-    "source": "https://apps.apple.com/kr/app/%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90/id1253773772",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/77/a7/90/77a790f3-6a06-26d3-9acf-0afb4cbc3264/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "7eleven 7-eleven seveneleven",
     "group": "market"
   },
   {
     "id": "6478385594",
     "name": "소노호텔앤리조트",
-    "original": "소노호텔앤리조트",
-    "source": "https://apps.apple.com/kr/app/%EC%86%8C%EB%85%B8%ED%98%B8%ED%85%94%EC%95%A4%EB%A6%AC%EC%A1%B0%ED%8A%B8/id6478385594",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/a8/8e/95a88ef0-e7ec-d4e9-d1a3-0a8d0884f070/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "소노호텔 소노리조트 sonohotels",
     "group": "travel"
   },
   {
     "id": "1527037287",
     "name": "스파오",
-    "original": "스파오 SPAO - 온라인 공식몰",
-    "source": "https://apps.apple.com/kr/app/%EC%8A%A4%ED%8C%8C%EC%98%A4-spao-%EC%98%A8%EB%9D%BC%EC%9D%B8-%EA%B3%B5%EC%8B%9D%EB%AA%B0/id1527037287",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/59/58/64595851-e33f-caac-3b24-816124a15314/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "spao",
     "group": "shopping"
   },
   {
     "id": "6749523533",
     "name": "스포애니",
-    "original": "스포애니",
-    "source": "https://apps.apple.com/kr/app/%EC%8A%A4%ED%8F%AC%EC%95%A0%EB%8B%88/id6749523533",
-    "category": "6013",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/25/ff/b1/25ffb131-c999-2c01-501a-fccec3e71231/AppIcon-1x_U007ephone-0-1-85-220-0.png/200x200bb.png",
     "aliases": "spoany",
     "group": "life"
   },
   {
     "id": "657305753",
     "name": "신라면세점",
-    "original": "신라면세점-뷰티,패션,주류 면세 쇼핑",
-    "source": "https://apps.apple.com/kr/app/%EC%8B%A0%EB%9D%BC%EB%A9%B4%EC%84%B8%EC%A0%90-%EB%B7%B0%ED%8B%B0-%ED%8C%A8%EC%85%98-%EC%A3%BC%EB%A5%98-%EB%A9%B4%EC%84%B8-%EC%87%BC%ED%95%91/id657305753",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/7f/f7/147ff72d-d505-8a58-b552-a7e9daca646d/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
     "aliases": "shilladutyfree",
     "group": "shopping"
   },
   {
     "id": "1174635397",
     "name": "신세계면세점",
-    "original": "신세계면세점",
-    "source": "https://apps.apple.com/kr/app/%EC%8B%A0%EC%84%B8%EA%B3%84%EB%A9%B4%EC%84%B8%EC%A0%90/id1174635397",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/b1/41/6cb14125-f48a-7f62-a137-5d4db183bcf5/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/200x200bb.png",
     "aliases": "shinsegaedutyfree",
     "group": "shopping"
   },
   {
     "id": "411625066",
     "name": "신세계백화점",
-    "original": "신세계백화점(비욘드신세계/비아신세계)",
-    "source": "https://apps.apple.com/kr/app/%EC%8B%A0%EC%84%B8%EA%B3%84%EB%B0%B1%ED%99%94%EC%A0%90-%EB%B9%84%EC%9A%98%EB%93%9C%EC%8B%A0%EC%84%B8%EA%B3%84-%EB%B9%84%EC%95%84%EC%8B%A0%EC%84%B8%EA%B3%84/id411625066",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/bb/5a/d1bb5acb-57fc-fd28-3700-8863e234b038/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "shinsegae 비욘드신세계 비아신세계",
     "group": "shopping"
   },
   {
     "id": "1580696737",
     "name": "신세계포인트",
-    "original": "신세계포인트",
-    "source": "https://apps.apple.com/kr/app/%EC%8B%A0%EC%84%B8%EA%B3%84%ED%8F%AC%EC%9D%B8%ED%8A%B8/id1580696737",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/32/d2/cf32d2b8-d578-655d-b6ff-714c1c0747ce/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "shinsegaepoint",
     "group": "points"
   },
   {
     "id": "515173864",
     "name": "쏘카",
-    "original": "쏘카",
-    "source": "https://apps.apple.com/kr/app/%EC%8F%98%EC%B9%B4/id515173864",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/d6/a5/a3d6a58d-e95c-4003-a592-8239185ebcd9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
     "aliases": "socar 소카",
     "group": "travel"
   },
   {
     "id": "1329381089",
     "name": "씨네Q",
-    "original": "씨네Q",
-    "source": "https://apps.apple.com/kr/app/%EC%94%A8%EB%84%A4q/id1329381089",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/7f/d4/197fd440-156d-2bf0-ee64-f98e7d79a7e3/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "씨네큐 시네큐 cineq",
     "group": "culture"
   },
   {
     "id": "1472491247",
     "name": "아마스빈",
-    "original": "아마스빈 멤버스",
-    "source": "https://apps.apple.com/kr/app/%EC%95%84%EB%A7%88%EC%8A%A4%EB%B9%88-%EB%A9%A4%EB%B2%84%EC%8A%A4/id1472491247",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple124/v4/76/a1/4a/76a14acc-749f-adda-453c-ba018bba49fd/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/200x200bb.png",
     "aliases": "amasvin",
     "group": "cafe"
   },
   {
     "id": "662044174",
     "name": "아모레몰",
-    "original": "AMORE MALL - 아모레몰",
-    "source": "https://apps.apple.com/kr/app/amore-mall-%EC%95%84%EB%AA%A8%EB%A0%88%EB%AA%B0/id662044174",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/35/42/15/35421583-33ab-f2cd-4cf9-e5df84495a72/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
     "aliases": "amoremall 아모레퍼시픽",
     "group": "shopping"
   },
   {
     "id": "373932237",
     "name": "아시아나항공",
-    "original": "아시아나항공",
-    "source": "https://apps.apple.com/kr/app/%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5/id373932237",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/0e/2c/670e2cb4-aa9c-42cd-821e-b015d5639937/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/200x200bb.png",
     "aliases": "아시아나 asiana asianaairlines",
     "group": "travel"
   },
   {
     "id": "1491283081",
     "name": "아이파크몰",
-    "original": "아이파크몰",
-    "source": "https://apps.apple.com/kr/app/%EC%95%84%EC%9D%B4%ED%8C%8C%ED%81%AC%EB%AA%B0/id1491283081",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/56/9f/c3569fea-39e9-e345-dc26-f10352282feb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "iparkmall",
     "group": "shopping"
   },
   {
     "id": "1437734675",
     "name": "아티제",
-    "original": "클럽아티제 - 아티제 멤버십",
-    "source": "https://apps.apple.com/kr/app/%ED%81%B4%EB%9F%BD%EC%95%84%ED%8B%B0%EC%A0%9C-%EC%95%84%ED%8B%B0%EC%A0%9C-%EB%A9%A4%EB%B2%84%EC%8B%AD/id1437734675",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/73/96/ca7396d5-8013-122f-d226-9a459ff50ac1/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "artisee 클럽아티제",
     "group": "cafe"
   },
   {
     "id": "1471995206",
     "name": "안스베이커리",
-    "original": "안스베이커리",
-    "source": "https://apps.apple.com/kr/app/%EC%95%88%EC%8A%A4%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC/id1471995206",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c9/32/6d/c9326d1e-92e4-b874-c12b-ed520024ff3f/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/200x200bb.png",
     "aliases": "ansbakery",
     "group": "cafe"
   },
   {
     "id": "365898918",
     "name": "알라딘",
-    "original": "알라딘",
-    "source": "https://apps.apple.com/kr/app/%EC%95%8C%EB%9D%BC%EB%94%98/id365898918",
-    "category": "6018",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b2/b2/35/b2b23551-d4bb-04db-3a1d-24264166b8ce/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/200x200bb.png",
     "aliases": "aladin",
     "group": "culture"
   },
   {
     "id": "6742396381",
     "name": "애슐리",
-    "original": "애슐리 멤버스",
-    "source": "https://apps.apple.com/kr/app/%EC%95%A0%EC%8A%90%EB%A6%AC-%EB%A9%A4%EB%B2%84%EC%8A%A4/id6742396381",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cf/a7/ae/cfa7aef7-b91b-025d-4069-185ba1ea44ec/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "ashley 애슐리퀸즈",
     "group": "food"
   },
   {
     "id": "1538919072",
     "name": "에너지플러스",
-    "original": "에너지플러스",
-    "source": "https://apps.apple.com/kr/app/%EC%97%90%EB%84%88%EC%A7%80%ED%94%8C%EB%9F%AC%EC%8A%A4/id1538919072",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/43/ee/f7/43eef771-827f-aed8-beec-9cea2e1c130a/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "energyplus gs칼텍스",
     "group": "travel"
   },
   {
     "id": "396584034",
     "name": "에버랜드",
-    "original": "Everland",
-    "source": "https://apps.apple.com/kr/app/everland/id396584034",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/24/b9/5324b9d6-ad2b-c3ca-86ce-d9d4814968f2/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "everland",
     "group": "culture"
   },
   {
     "id": "6761522475",
     "name": "에어로케이",
-    "original": "에어로케이항공",
-    "source": "https://apps.apple.com/kr/app/%EC%97%90%EC%96%B4%EB%A1%9C%EC%BC%80%EC%9D%B4%ED%95%AD%EA%B3%B5/id6761522475",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/f7/a1/1ff7a133-e587-71c7-e507-8a04d60ebcdf/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "aerok 에어로케이항공",
     "group": "travel"
   },
   {
     "id": "603844013",
     "name": "에어부산",
-    "original": "에어부산",
-    "source": "https://apps.apple.com/kr/app/%EC%97%90%EC%96%B4%EB%B6%80%EC%82%B0/id603844013",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b8/6d/35/b86d3562-380c-e014-edd0-a0a18efe267d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "airbusan",
     "group": "travel"
   },
   {
     "id": "1140026677",
     "name": "에어서울",
-    "original": "에어서울",
-    "source": "https://apps.apple.com/kr/app/%EC%97%90%EC%96%B4%EC%84%9C%EC%9A%B8/id1140026677",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/80/7e/c1/807ec14b-879b-ea17-a7ef-5820dcf5b5ff/AppIcon-0-0-1x_U007epad-0-85-220.png/200x200bb.png",
     "aliases": "airseoul",
     "group": "travel"
   },
   {
     "id": "6566176762",
     "name": "에어프레미아",
-    "original": "에어프레미아",
-    "source": "https://apps.apple.com/kr/app/%EC%97%90%EC%96%B4%ED%94%84%EB%A0%88%EB%AF%B8%EC%95%84/id6566176762",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/77/aa/6d77aa0a-346a-09c1-902d-df8ecd426e75/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
     "aliases": "airpremia",
     "group": "travel"
   },
   {
     "id": "1190023113",
     "name": "엽기떡볶이",
-    "original": "엽기떡볶이",
-    "source": "https://apps.apple.com/kr/app/%EC%97%BD%EA%B8%B0%EB%96%A1%EB%B3%B6%EC%9D%B4/id1190023113",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/42/f7/6342f720-477b-e5c8-b902-661277b9f115/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "동대문엽기떡볶이 엽떡",
     "group": "food"
   },
   {
     "id": "818327738",
     "name": "영등포구립도서관",
-    "original": "영등포구립 도서관",
-    "source": "https://apps.apple.com/kr/app/%EC%98%81%EB%93%B1%ED%8F%AC%EA%B5%AC%EB%A6%BD-%EB%8F%84%EC%84%9C%EA%B4%80/id818327738",
-    "category": "6018",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/82/33/7f8233bc-d8a2-962a-6713-ed0f8e89ea9d/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "영등포도서관",
     "group": "culture"
   },
   {
     "id": "6447231557",
     "name": "영풍문고",
-    "original": "영풍문고",
-    "source": "https://apps.apple.com/kr/app/%EC%98%81%ED%92%8D%EB%AC%B8%EA%B3%A0/id6447231557",
-    "category": "6018",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b9/38/46/b93846cf-0668-fc85-ff1e-dce9b6a8dffd/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/200x200bb.png",
     "aliases": "ypbooks",
     "group": "culture"
   },
   {
     "id": "1623791013",
     "name": "예술의전당",
-    "original": "예술의전당 싹패스",
-    "source": "https://apps.apple.com/kr/app/%EC%98%88%EC%88%A0%EC%9D%98%EC%A0%84%EB%8B%B9-%EC%8B%B9%ED%8C%A8%EC%8A%A4/id1623791013",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/2d/57/dc2d5752-ef7f-b6a6-9fc1-c5df1c7aff87/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "seoulartscenter 싹패스 예당",
     "group": "culture"
   },
   {
     "id": "1008236892",
     "name": "오늘의집",
-    "original": "오늘의집 - 라이프스타일 슈퍼앱",
-    "source": "https://apps.apple.com/kr/app/%EC%98%A4%EB%8A%98%EC%9D%98%EC%A7%91-%EB%9D%BC%EC%9D%B4%ED%94%84%EC%8A%A4%ED%83%80%EC%9D%BC-%EC%8A%88%ED%8D%BC%EC%95%B1/id1008236892",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/1e/3f/131e3fbd-e5a9-32f6-b8da-8a207ad121ba/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/200x200bb.png",
     "aliases": "ohou ohouse",
     "group": "life"
   },
   {
     "id": "873779010",
     "name": "올리브영",
-    "original": "올리브영",
-    "source": "https://apps.apple.com/kr/app/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81/id873779010",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/0d/66/aa0d6609-c476-cbc0-1b78-481791a28296/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "oliveyoung olive young 올영 cj올리브영",
     "group": "shopping"
   },
   {
     "id": "6535655118",
     "name": "와인앤모어",
-    "original": "와인앤모어 - WINE&MORE",
-    "source": "https://apps.apple.com/kr/app/%EC%99%80%EC%9D%B8%EC%95%A4%EB%AA%A8%EC%96%B4-wine-more/id6535655118",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/82/0b/56820bf3-83f1-28d2-a8e6-0bb3185f468c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "wineandmore wine&more",
     "group": "market"
   },
   {
     "id": "6740196427",
     "name": "왓더버거",
-    "original": "왓더버거",
-    "source": "https://apps.apple.com/kr/app/%EC%99%93%EB%8D%94%EB%B2%84%EA%B1%B0/id6740196427",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/14/37/991437cd-7869-4939-e8a4-956b7be35a48/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "whattheburger",
     "group": "food"
   },
   {
     "id": "791417363",
     "name": "용인시도서관",
-    "original": "용인시도서관",
-    "source": "https://apps.apple.com/kr/app/%EC%9A%A9%EC%9D%B8%EC%8B%9C%EB%8F%84%EC%84%9C%EA%B4%80/id791417363",
-    "category": "6018",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/37/bd/aa37bd30-6965-dbe2-b1ca-afaae8921fcb/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "용인도서관",
     "group": "culture"
   },
   {
     "id": "532097000",
     "name": "유니버설 스튜디오 재팬",
-    "original": "ユニバーサル・スタジオ・ジャパン 公式アプリ",
-    "source": "https://apps.apple.com/kr/app/%E3%83%A6%E3%83%8B%E3%83%90%E3%83%BC%E3%82%B5%E3%83%AB-%E3%82%B9%E3%82%BF%E3%82%B8%E3%82%AA-%E3%82%B8%E3%83%A3%E3%83%91%E3%83%B3-%E5%85%AC%E5%BC%8F%E3%82%A2%E3%83%97%E3%83%AA/id532097000",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/53/53/1d/53531d4d-e1ad-3503-27fb-23db7ada980f/USJAppIconProd-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/200x200bb.png",
     "aliases": "usj universalstudiosjapan 유니버설스튜디오재팬 유니버셜스튜디오재팬",
     "group": "culture"
   },
   {
     "id": "1636816705",
     "name": "이마트24",
-    "original": "이마트24",
-    "source": "https://apps.apple.com/kr/app/%EC%9D%B4%EB%A7%88%ED%8A%B824/id1636816705",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8f/5a/83/8f5a8379-7e82-2a88-5008-b2cc12c99eda/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "emart24 이마트이십사",
     "group": "market"
   },
   {
     "id": "6739762348",
     "name": "이삭토스트",
-    "original": "이삭토스트",
-    "source": "https://apps.apple.com/kr/app/%EC%9D%B4%EC%82%AD%ED%86%A0%EC%8A%A4%ED%8A%B8/id6739762348",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/95/4d/13/954d13ca-be53-039a-8feb-698dc9ffe3fd/IssacAppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/200x200bb.png",
     "aliases": "isaactoast",
     "group": "food"
   },
   {
     "id": "1199278868",
     "name": "이스타항공",
-    "original": "이스타항공",
-    "source": "https://apps.apple.com/kr/app/%EC%9D%B4%EC%8A%A4%ED%83%80%ED%95%AD%EA%B3%B5/id1199278868",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/d2/9e/1ad29eb7-c81a-48e6-d64f-6a0a848a153b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
     "aliases": "eastarjet",
     "group": "travel"
   },
   {
     "id": "6743690389",
     "name": "인천공항면세점",
-    "original": "인천공항면세점",
-    "source": "https://apps.apple.com/kr/app/%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD%EB%A9%B4%EC%84%B8%EC%A0%90/id6743690389",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/9d/a0/319da024-573d-7b2c-77b0-cbf8efb1973d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "인천국제공항면세점",
     "group": "shopping"
   },
   {
     "id": "6767444742",
     "name": "자담치킨",
-    "original": "자담치킨 스마트주문",
-    "source": "https://apps.apple.com/kr/app/%EC%9E%90%EB%8B%B4%EC%B9%98%ED%82%A8-%EC%8A%A4%EB%A7%88%ED%8A%B8%EC%A3%BC%EB%AC%B8/id6767444742",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/ef/b8/11efb884-59a1-beb1-e109-7c137e058a09/JadamAppIcon-0-0-1x_U007epad-0-1-85-220.jpeg/200x200bb.png",
     "aliases": "자담",
     "group": "food"
   },
   {
     "id": "547951480",
     "name": "자라",
-    "original": "ZARA",
-    "source": "https://apps.apple.com/kr/app/zara/id547951480",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/15/d6/8115d680-cb5e-38fb-ad00-96053763306e/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-sRGB-0-85-220.png/200x200bb.png",
     "aliases": "zara",
     "group": "shopping"
   },
   {
     "id": "474175190",
     "name": "자라홈",
-    "original": "Zara Home",
-    "source": "https://apps.apple.com/kr/app/zara-home/id474175190",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/90/1b/a2/901ba2f2-4380-afd6-236b-24a363b947e5/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/200x200bb.png",
     "aliases": "zarahome",
     "group": "life"
   },
   {
     "id": "373053637",
     "name": "제주항공",
-    "original": "제주항공",
-    "source": "https://apps.apple.com/kr/app/%EC%A0%9C%EC%A3%BC%ED%95%AD%EA%B3%B5/id373053637",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/88/1c/a5881cc5-3f64-bfb6-a05a-de336ffae8ed/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "jejuair",
     "group": "travel"
   },
   {
     "id": "435624636",
     "name": "진에어",
-    "original": "진에어",
-    "source": "https://apps.apple.com/kr/app/%EC%A7%84%EC%97%90%EC%96%B4/id435624636",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/69/ca/8c/69ca8cca-c029-021b-e303-bc427f461e90/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.jpeg/200x200bb.png",
     "aliases": "jinair",
     "group": "travel"
   },
   {
     "id": "1603180638",
     "name": "짐박스",
-    "original": "짐박스 - 내가 찾던 진정한 헬스장",
-    "source": "https://apps.apple.com/kr/app/%EC%A7%90%EB%B0%95%EC%8A%A4-%EB%82%B4%EA%B0%80-%EC%B0%BE%EB%8D%98-%EC%A7%84%EC%A0%95%ED%95%9C-%ED%97%AC%EC%8A%A4%EC%9E%A5/id1603180638",
-    "category": "6013",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/52/78/3e527887-89f2-8913-5fc8-65bfddb04a36/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
     "aliases": "gymbox",
     "group": "life"
   },
   {
     "id": "6657979598",
     "name": "차백도",
-    "original": "차백도",
-    "source": "https://apps.apple.com/kr/app/%EC%B0%A8%EB%B0%B1%EB%8F%84/id6657979598",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/10/12/d110127c-9dee-3998-a51b-602871c2889f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "chabaidao",
     "group": "cafe"
   },
   {
     "id": "6502439682",
     "name": "CHAGEE",
-    "original": "CHAGEE",
-    "source": "https://apps.apple.com/kr/app/chagee/id6502439682",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/87/43/ec874382-f11f-3d6d-d39b-9c4a5555dc14/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "chagee 차지",
     "group": "cafe"
   },
   {
     "id": "1438825998",
     "name": "차지비",
-    "original": "차지비",
-    "source": "https://apps.apple.com/kr/app/%EC%B0%A8%EC%A7%80%EB%B9%84/id1438825998",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c2/36/97/c236972b-7b77-4179-5984-942029c50ab6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "전기차충전",
     "group": "travel"
   },
   {
     "id": "1195510209",
     "name": "창원시도서관",
-    "original": "창원시 도서관",
-    "source": "https://apps.apple.com/kr/app/%EC%B0%BD%EC%9B%90%EC%8B%9C-%EB%8F%84%EC%84%9C%EA%B4%80/id1195510209",
-    "category": "6018",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d0/2d/e1/d02de117-e116-e551-4c1d-e33c47e31dad/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
     "aliases": "창원도서관",
     "group": "culture"
   },
   {
     "id": "6763393160",
     "name": "치폴레",
-    "original": "Chipotle 한국",
-    "source": "https://apps.apple.com/kr/app/chipotle-%ED%95%9C%EA%B5%AD/id6763393160",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3e/6c/89/3e6c89cd-f6bf-da97-a63e-39c62cc336e6/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "chipotle",
     "group": "food"
   },
   {
     "id": "6800228937",
     "name": "카페인중독",
-    "original": "카페인중독",
-    "source": "https://apps.apple.com/kr/app/%EC%B9%B4%ED%8E%98%EC%9D%B8%EC%A4%91%EB%8F%85/id6800228937",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f8/af/26/f8af2617-ae38-d2e4-c42f-a30b025358de/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
     "aliases": "",
     "group": "cafe"
   },
   {
     "id": "1482718354",
     "name": "커피빈",
-    "original": "커피빈",
-    "source": "https://apps.apple.com/kr/app/%EC%BB%A4%ED%94%BC%EB%B9%88/id1482718354",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/50/4b/7e/504b7eeb-2c37-379e-ec2e-3a69ab37fd6b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "coffeebean thecoffeebean",
     "group": "cafe"
   },
   {
     "id": "383539271",
     "name": "컬쳐랜드",
-    "original": "컬쳐랜드",
-    "source": "https://apps.apple.com/kr/app/%EC%BB%AC%EC%B3%90%EB%9E%9C%EB%93%9C/id383539271",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/74/08/e0/7408e0cc-199c-26d9-bd3f-178317c20a43/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "cultureland 컬처랜드",
     "group": "culture"
   },
   {
     "id": "6742086811",
     "name": "컴포즈커피",
-    "original": "컴포즈커피",
-    "source": "https://apps.apple.com/kr/app/%EC%BB%B4%ED%8F%AC%EC%A6%88%EC%BB%A4%ED%94%BC/id6742086811",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/88/30/df883030-2f6f-c93b-a077-54b904d94891/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
     "aliases": "compose coffee 컴포즈 composecoffee",
     "group": "cafe"
   },
   {
     "id": "577363344",
     "name": "케이스티파이",
-    "original": "CASETiFY",
-    "source": "https://apps.apple.com/kr/app/casetify/id577363344",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/0d/5e/d40d5e10-1ac9-6d70-0ad0-bff136302fea/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "casetify",
     "group": "shopping"
   },
   {
     "id": "1000558562",
     "name": "코레일",
-    "original": "코레일+",
-    "source": "https://apps.apple.com/kr/app/%EC%BD%94%EB%A0%88%EC%9D%BC/id1000558562",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/8f/75/9e8f757d-3d08-acf1-70b8-9a8174caf1f6/AppIconNew-0-0-1x_U007ephone-0-11-0-85-220.png/200x200bb.png",
     "aliases": "korail 코레일톡 ktx 케이티엑스",
     "group": "travel"
   },
   {
     "id": "1141830073",
     "name": "코오롱몰",
-    "original": "코오롱몰",
-    "source": "https://apps.apple.com/kr/app/%EC%BD%94%EC%98%A4%EB%A1%B1%EB%AA%B0/id1141830073",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/8a/f4/bd8af4d5-0dd9-bc35-269b-cc53524fcf4f/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "kolonmall",
     "group": "shopping"
   },
   {
     "id": "6465872138",
     "name": "쿠우쿠우",
-    "original": "쿠우쿠우 멤버십",
-    "source": "https://apps.apple.com/kr/app/%EC%BF%A0%EC%9A%B0%EC%BF%A0%EC%9A%B0-%EB%A9%A4%EB%B2%84%EC%8B%AD/id6465872138",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/d6/1a/05d61a23-c91b-f5d5-5ab4-56320f050c58/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "qooqoo",
     "group": "food"
   },
   {
     "id": "6744682724",
     "name": "쿠차라",
-    "original": "쿠차라 - 손안에서 완성하는 멕시칸 그릴 오더",
-    "source": "https://apps.apple.com/kr/app/%EC%BF%A0%EC%B0%A8%EB%9D%BC-%EC%86%90%EC%95%88%EC%97%90%EC%84%9C-%EC%99%84%EC%84%B1%ED%95%98%EB%8A%94-%EB%A9%95%EC%8B%9C%EC%B9%B8-%EA%B7%B8%EB%A6%B4-%EC%98%A4%EB%8D%94/id6744682724",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/7f/d9/1e7fd9ed-bd0f-7314-6db7-951824466e89/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
     "aliases": "cuchara",
     "group": "food"
   },
   {
     "id": "1499022828",
     "name": "쿠쿠",
-    "original": "쿠쿠통합몰",
-    "source": "https://apps.apple.com/kr/app/%EC%BF%A0%EC%BF%A0%ED%86%B5%ED%95%A9%EB%AA%B0/id1499022828",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/46/1c/c2461c3e-9415-a05e-c62f-dabba0d6805b/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/200x200bb.png",
     "aliases": "cuckoo 쿠쿠통합몰",
     "group": "life"
   },
   {
     "id": "1664659696",
     "name": "크린토피아",
-    "original": "크린토피아",
-    "source": "https://apps.apple.com/kr/app/%ED%81%AC%EB%A6%B0%ED%86%A0%ED%94%BC%EC%95%84/id1664659696",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/64/96/3f/64963ff7-5cd4-b778-9e78-84e4c4b8eb66/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "cleantopia",
     "group": "life"
   },
   {
     "id": "1490580239",
     "name": "크림",
-    "original": "KREAM(크림)",
-    "source": "https://apps.apple.com/kr/app/kream-%ED%81%AC%EB%A6%BC/id1490580239",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/09/42/a1094291-533b-dd9f-0038-33d203650610/AppIcon-0-0-1x_U007epad-0-1-85-220.png/200x200bb.png",
     "aliases": "kream",
     "group": "shopping"
   },
   {
     "id": "961850126",
     "name": "클룩",
-    "original": "클룩 KLOOK: 액티비티, 투어, 렌터카 예약",
-    "source": "https://apps.apple.com/kr/app/%ED%81%B4%EB%A3%A9-klook-%EC%95%A1%ED%8B%B0%EB%B9%84%ED%8B%B0-%ED%88%AC%EC%96%B4-%EB%A0%8C%ED%84%B0%EC%B9%B4-%EC%98%88%EC%95%BD/id961850126",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/92/9a/28/929a285c-4964-b60e-b884-9da2bf6242b7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "klook",
     "group": "travel"
   },
   {
     "id": "6450527998",
     "name": "키자니아",
-    "original": "키자니아 줄서기 알림",
-    "source": "https://apps.apple.com/kr/app/%ED%82%A4%EC%9E%90%EB%8B%88%EC%95%84-%EC%A4%84%EC%84%9C%EA%B8%B0-%EC%95%8C%EB%A6%BC/id6450527998",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/8b/e2/468be2f3-7431-c4e3-7b65-2a41debc06ac/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/200x200bb.png",
     "aliases": "kidzania",
     "group": "culture"
   },
   {
     "id": "6450069980",
     "name": "탑텐",
-    "original": "TOPTEN10",
-    "source": "https://apps.apple.com/kr/app/topten10/id6450069980",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9b/bc/89/9bbc89d0-5e6f-1f6e-c053-686a45ecf8d2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "topten topten10",
     "group": "shopping"
   },
   {
     "id": "6748834980",
     "name": "테라커피",
-    "original": "테라커피",
-    "source": "https://apps.apple.com/kr/app/%ED%85%8C%EB%9D%BC%EC%BB%A4%ED%94%BC/id6748834980",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/a6/f6/eca6f663-8770-a78e-ed2f-5c81b1590fb6/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/200x200bb.png",
     "aliases": "",
     "group": "cafe"
   },
   {
     "id": "6443460235",
     "name": "텐퍼센트커피",
-    "original": "텐퍼센트커피",
-    "source": "https://apps.apple.com/kr/app/%ED%85%90%ED%8D%BC%EC%84%BC%ED%8A%B8%EC%BB%A4%ED%94%BC/id6443460235",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/4c/fc/be4cfcd2-91c4-21a6-a80f-60f57262d8d9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
     "aliases": "텐퍼센트 tenpercentcoffee",
     "group": "cafe"
   },
   {
     "id": "564901451",
     "name": "트리니티항공",
-    "original": "트리니티항공",
-    "source": "https://apps.apple.com/kr/app/%ED%8A%B8%EB%A6%AC%EB%8B%88%ED%8B%B0%ED%95%AD%EA%B3%B5/id564901451",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/73/12/d9731281-ae34-01c4-93a9-420df94d2e11/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "trinity",
     "group": "travel"
   },
   {
     "id": "1021825736",
     "name": "티켓링크",
-    "original": "티켓링크",
-    "source": "https://apps.apple.com/kr/app/%ED%8B%B0%EC%BC%93%EB%A7%81%ED%81%AC/id1021825736",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/45/8e/5f458ed9-f8a6-d223-cf75-d181430e0add/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/200x200bb.png",
     "aliases": "ticketlink",
     "group": "culture"
   },
   {
     "id": "6755079710",
     "name": "파라타항공",
-    "original": "파라타항공 - 최저가요금검색",
-    "source": "https://apps.apple.com/kr/app/%ED%8C%8C%EB%9D%BC%ED%83%80%ED%95%AD%EA%B3%B5-%EC%B5%9C%EC%A0%80%EA%B0%80%EC%9A%94%EA%B8%88%EA%B2%80%EC%83%89/id6755079710",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/31/95/1a/31951a5c-daad-f60f-d305-ad515e9c4f02/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "parataair",
     "group": "travel"
   },
   {
     "id": "6758772033",
     "name": "파파이스",
-    "original": "파파이스 - 치킨&버거 주문앱",
-    "source": "https://apps.apple.com/kr/app/%ED%8C%8C%ED%8C%8C%EC%9D%B4%EC%8A%A4-%EC%B9%98%ED%82%A8-%EB%B2%84%EA%B1%B0-%EC%A3%BC%EB%AC%B8%EC%95%B1/id6758772033",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/8d/b3/8d8db3c3-295e-13cb-fca5-a52f67c69ed0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "popeyes",
     "group": "food"
   },
   {
     "id": "924292102",
     "name": "페이코",
-    "original": "페이코 PAYCO - 혜택까지 똑똑한 간편결제",
-    "source": "https://apps.apple.com/kr/app/%ED%8E%98%EC%9D%B4%EC%BD%94-payco-%ED%98%9C%ED%83%9D%EA%B9%8C%EC%A7%80-%EB%98%91%EB%98%91%ED%95%9C-%EA%B0%84%ED%8E%B8%EA%B2%B0%EC%A0%9C/id924292102",
-    "category": "6012",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/c3/6c/cac36c39-11c2-74bb-def0-af2c394f5a53/AppIcon-0-0-1x_U007ephone-0-1-0-sRGB-85-220.png/200x200bb.png",
     "aliases": "payco",
     "group": "points"
   },
   {
     "id": "6478901226",
     "name": "포토그레이",
-    "original": "포토그레이",
-    "source": "https://apps.apple.com/kr/app/%ED%8F%AC%ED%86%A0%EA%B7%B8%EB%A0%88%EC%9D%B4/id6478901226",
-    "category": "6016",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/d9/4e/7fd94e83-9190-4989-2b8b-4af6894eab29/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/200x200bb.png",
     "aliases": "photogray",
     "group": "culture"
   },
   {
     "id": "6444139679",
     "name": "푸라닭",
-    "original": "푸라닭 치킨",
-    "source": "https://apps.apple.com/kr/app/%ED%91%B8%EB%9D%BC%EB%8B%AD-%EC%B9%98%ED%82%A8/id6444139679",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/dc/b5/e5dcb590-f083-6689-2c8d-fa9fe3dfb06c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "puradak 푸라닭치킨",
     "group": "food"
   },
   {
     "id": "393761209",
     "name": "피자헛",
-    "original": "피자헛",
-    "source": "https://apps.apple.com/kr/app/%ED%94%BC%EC%9E%90%ED%97%9B/id393761209",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/a2/23/d1a223ba-dfe9-8216-87c4-ec67a9f42088/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/200x200bb.png",
     "aliases": "pizzahut",
     "group": "food"
   },
   {
     "id": "6760605739",
     "name": "하삼동커피",
-    "original": "하삼동커피",
-    "source": "https://apps.apple.com/kr/app/%ED%95%98%EC%82%BC%EB%8F%99%EC%BB%A4%ED%94%BC/id6760605739",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/97/b0/9097b00a-a104-3c7b-a579-a27e48ac8969/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/200x200bb.png",
     "aliases": "하삼동",
     "group": "cafe"
   },
   {
     "id": "6475017506",
     "name": "하이디라오",
-    "original": "Haidilao",
-    "source": "https://apps.apple.com/kr/app/haidilao/id6475017506",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a9/13/e0/a913e089-473d-275f-7b8c-fb7a886485a3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "haidilao",
     "group": "food"
   },
   {
     "id": "6737788391",
     "name": "하이오커피",
-    "original": "하이오커피",
-    "source": "https://apps.apple.com/kr/app/%ED%95%98%EC%9D%B4%EC%98%A4%EC%BB%A4%ED%94%BC/id6737788391",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d8/2e/21/d82e2188-5908-fd05-aa72-e521ae4b1ee2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "하이오",
     "group": "cafe"
   },
   {
     "id": "1306431302",
     "name": "한화리조트",
-    "original": "한화리조트",
-    "source": "https://apps.apple.com/kr/app/%ED%95%9C%ED%99%94%EB%A6%AC%EC%A1%B0%ED%8A%B8/id1306431302",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/eb/dd/37/ebdd3774-56fb-fd5b-baa1-02260cf9b231/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "hanwharesort",
     "group": "travel"
   },
   {
     "id": "1436812610",
     "name": "현대면세점",
-    "original": "현대면세점",
-    "source": "https://apps.apple.com/kr/app/%ED%98%84%EB%8C%80%EB%A9%B4%EC%84%B8%EC%A0%90/id1436812610",
-    "category": "store",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/ad/32/34ad3286-8bad-d5a4-0bf9-b2e3eeab59ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/200x200bb.png",
     "aliases": "hyundaidutyfree",
     "group": "shopping"
   },
   {
     "id": "1077550649",
     "name": "홍콩 디즈니랜드",
-    "original": "홍콩 디즈니랜드",
-    "source": "https://apps.apple.com/kr/app/%ED%99%8D%EC%BD%A9-%EB%94%94%EC%A6%88%EB%8B%88%EB%9E%9C%EB%93%9C/id1077550649",
-    "category": "6003",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/00/83/71/008371a7-c262-a847-cbc9-dbc53f16eb8e/AppIconHkdl-0-0-1x_U007ephone-0-1-0-85-220.png/200x200bb.png",
     "aliases": "홍콩디즈니랜드 hongkongdisneyland",
     "group": "culture"
   },
   {
     "id": "6468945008",
     "name": "희차",
-    "original": "heytea",
-    "source": "https://apps.apple.com/kr/app/heytea/id6468945008",
-    "category": "food",
-    "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d9/0a/e5/d90ae55f-e574-253a-bdaf-d370e1b2032c/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/200x200bb.png",
     "aliases": "heytea 헤이티",
     "group": "cafe"
   }

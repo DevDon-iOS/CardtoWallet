@@ -53,16 +53,8 @@ struct MembershipForm: Equatable {
 
     func request(calendar: Calendar = .current) -> PassSigningService.Membership? {
         guard !company.isEmpty, !code.isEmpty, !memberName.isEmpty, validationMessage == nil else { return nil }
-        let template: String = switch company {
-        case "스타벅스": "Starbucks"
-        case "KT 멤버십": "KT"
-        case "이마트": "Emart"
-        case "L.POINT": "L.Point"
-        case "CU": "CU"
-        default: "Custom"
-        }
         return .init(
-            brand: template, brandName: company,
+            brand: "Custom", brandName: company,
             name: memberName, membershipNumber: code,
             expirationDate: expiration.flatMap { calendar.dateInterval(of: .day, for: $0)?.end }
         )

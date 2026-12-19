@@ -11,128 +11,90 @@ struct ContentView: View {
     @Environment(\.colorScheme) private var scheme
     @State private var issuing = false
     @State private var expirySelection = Date()
-    private var searchVisible: Bool { editing || brandedFocus }
     @State private var card = MembershipForm()
-    @State private var editing = false
     @State private var date = false
     @State private var scan = false
     @State private var scanBrands = false
-    @State private var query = ""
     @State private var browse = false
-    @State private var route: [Department] = []
-    @FocusState private var brandedFocus: Bool
+    @ScaledMetric(relativeTo: .largeTitle) private var brandSize: CGFloat = 40
     @FocusState private var focus: Entry?
     @Environment(\.accessibilityReduceMotion) private var reduced
-    @Environment(\.dynamicTypeSize) private var type
     private enum Entry { case number, name }
     private var movement: Animation? { reduced ? nil : .smooth(duration: 0.36) }
-
-    private var contentTransition: AnyTransition {
-        if reduced { return .identity }
-        return .asymmetric(
-            insertion: .opacity.combined(with: .scale(scale: 0.986, anchor: .top))
-                .animation(.easeOut(duration: 0.20).delay(0.13)),
-            removal: .opacity.animation(.easeOut(duration: 0.13)))
-    }
-
-    private var color: Color {
-        switch card.company {
-        case "스타벅스": Color(red: 0.36, green: 0.86, blue: 0.70)
-        case "파리바게뜨", "이케아": Color(red: 0.38, green: 0.62, blue: 1)
-        case "맥도날드", "메가MGC커피": Color(red: 1, green: 0.75, blue: 0.25)
-        case "CGV", "유니클로": Color(red: 1, green: 0.47, blue: 0.4)
-        case "":
-            Color(red: 0.44, green: 0.68, blue: 1)
-        default: Color(red: 0.58, green: 0.55, blue: 0.94)
-        }
-    }
 
     var body: some View {
         VStack(spacing: 0) {
             HStack {
                 Text("멤버십 추가").font(.largeTitle.bold()).tracking(-1.3)
                 Spacer()
-                if !searchVisible {
-                    Button {
-                        focus = nil
-                        scan = true
-                    } label: {
-                        Image(systemName: "barcode.viewfinder").font(.system(size: 23, weight: .medium))
-                            .frame(width: 48, height: 48)
-                    }.buttonStyle(.plain).accessibilityLabel("바코드 스캔")
-                        .walletGlass(in: Circle())
-                }
+                Button {
+                    focus = nil
+                    scan = true
+                } label: {
+                    Image(systemName: "barcode.viewfinder").font(.system(size: 23, weight: .medium))
+                        .frame(width: 48, height: 48)
+                }.buttonStyle(.plain).accessibilityLabel("바코드 스캔")
+                    .walletGlass(in: Circle())
             }.frame(minHeight: 48).padding(.horizontal, 24).padding(.top, 15)
-            if searchVisible {
+
+            ScrollView {
                 VStack(spacing: 0) {
-                    searchBox.padding(.top, 22).padding(.bottom, 12)
-                    BrandResults(query: query, selected: card.company, choose: choose)
-                }.transition(contentTransition)
-            } else {
-                VStack(spacing: 0) {
-                    ScrollView {
-                        VStack(spacing: 0) {
-                            brandHeader
-                            memberFields.padding(.top, 43)
-                            if let message = card.validationMessage {
-                                Text(message).font(.footnote).foregroundStyle(.red)
-                                    .frame(maxWidth: .infinity, alignment: .leading)
-                                    .padding(.horizontal, 32).padding(.top, 10)
-                            }
-                            if let policy = URL(string: "https://github.com/DevDon-iOS/CardtoWallet/blob/main/PRIVACY.md") {
-                                Link("개인정보 처리방침", destination: policy)
-                                    .font(.footnote)
-                                    .foregroundStyle(.secondary)
-                                    .frame(minHeight: 44)
-                                    .accessibilityIdentifier("privacy.policy")
-                            }
-                        }.padding(.bottom, 16)
-                    }.scrollDismissesKeyboard(.interactively).scrollIndicators(.hidden)
-                    if focus == nil {
-                        WalletAction(card: $card, issuing: $issuing)
-                            .frame(maxWidth: 510).padding(.horizontal, 24)
-                            .padding(.bottom, 20).padding(.top, 12)
-                            .transition(reduced ? .identity : .opacity)
+                    brandHeader
+                    memberFields.padding(.top, 42)
+                    if let message = card.validationMessage {
+                        Text(message).font(.footnote).foregroundStyle(.red)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .padding(.top, 10)
                     }
-                }.transition(contentTransition)
+                    if let policy = URL(string: "https://github.com/DevDon-iOS/CardtoWallet/blob/main/PRIVACY.md") {
+                        Link("개인정보 처리방침", destination: policy)
+                            .font(.footnote)
+                            .foregroundStyle(.secondary)
+                            .frame(minHeight: 46)
+                            .accessibilityIdentifier("privacy.policy")
+                    }
+                }.padding(.horizontal, 24).padding(.bottom, 16)
+            }.scrollDismissesKeyboard(.interactively).scrollIndicators(.hidden)
+
+            if focus == nil {
+                WalletAction(card: $card, issuing: $issuing)
+                    .frame(maxWidth: 510).padding(.horizontal, 24)
+                    .padding(.bottom, 20).padding(.top, 12)
+                    .transition(reduced ? .identity : .opacity)
             }
         }
         .frame(maxWidth: 580).frame(maxWidth: .infinity)
         .disabled(issuing)
         .animation(reduced ? nil : .easeOut(duration: 0.18), value: focus == nil)
-        .animation(movement, value: searchVisible)
-        .animation(movement, value: card.company)
         .background {
-            ZStack {
-                Color(uiColor: .systemGroupedBackground)
-                LinearGradient(
-                    colors: [color.opacity(0.25), color.opacity(0.10), .clear, .clear],
-                    startPoint: .topLeading, endPoint: UnitPoint(x: 0.82, y: 0.89))
+            LinearGradient(
+                colors: [
+                    scheme == .dark ? Color(red: 0.09, green: 0.16, blue: 0.26) : Color(red: 0.81, green: 0.89, blue: 1),
+                    Color(uiColor: .systemGroupedBackground),
+                ],
+                startPoint: .topLeading, endPoint: UnitPoint(x: 0.35, y: 0.58)
+            )
+            .overlay {
                 RadialGradient(
-                    colors: [
-                        .white.opacity(scheme == .dark ? 0.06 : 0.93),
-                        .white.opacity(scheme == .dark ? 0.01 : 0.10), .clear,
-                    ],
-                    center: UnitPoint(x: 0.68, y: 0.26), startRadius: 42, endRadius: 290)
-            }.animation(movement, value: color).ignoresSafeArea()
+                    colors: [.white.opacity(scheme == .dark ? 0.06 : 0.75), .clear],
+                    center: .topTrailing, startRadius: 0, endRadius: 355)
+            }
+            .ignoresSafeArea()
         }
         .sheet(isPresented: $browse) {
-            Departments(path: $route, selected: card.company, choose: choose)
+            Departments(selected: card.company, choose: choose)
         }
         .fullScreenCover(isPresented: $scan) {
             BarcodeScannerView(
                 company: card.company,
                 selectingBrand: scanBrands,
-                selectBrand: {
-                    route = []
-                    scanBrands = true
-                }
+                selectBrand: { scanBrands = true }
             ) { result in
                 if let result { card.number = result }
                 scan = false
             }
             .sheet(isPresented: $scanBrands) {
-                Departments(path: $route, selected: card.company, choose: choose)
+                Departments(selected: card.company, choose: choose)
                     .preferredColorScheme(scheme)
             }
         }
@@ -166,76 +128,43 @@ struct ContentView: View {
         }
     }
 
-    @ViewBuilder private var brandHeader: some View {
-        if card.company.isEmpty {
-            Button {
-                openGroups()
-            } label: {
-                CollectiveMark().frame(height: 120)
-            }.buttonStyle(.plain).accessibilityLabel("업종별 브랜드 선택").padding(.top, 42)
-            HStack(spacing: 12) {
-                Button {
-                    openGroups()
-                } label: {
-                    HStack(spacing: 9) {
-                        Text("업종별로 찾기").font(.headline)
-                        Image(systemName: "chevron.down").font(.system(size: 13, weight: .semibold))
-                            .foregroundStyle(.secondary)
-                    }.padding(.horizontal, 20).frame(minHeight: 52)
-                }.buttonStyle(.plain).walletGlass()
-                GlassCircle(
-                    icon: "magnifyingglass", label: "브랜드 검색 또는 직접 입력", action: startSearch)
-            }.padding(.top, 20)
-        } else {
-            Button {
-                openGroups()
-            } label: {
-                VStack(spacing: 20) {
-                    BrandMark(name: card.company, size: 96).clipShape(Circle())
+    private var brandHeader: some View {
+        VStack(spacing: 24) {
+            Group {
+                if card.company.isEmpty {
+                    MembershipBarcode()
+                } else {
+                    Text(card.company)
+                        .font(.system(size: brandSize, weight: .bold)).tracking(-1.4)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
                         .id(card.company)
-                        .transition(reduced ? .identity : .opacity.combined(with: .scale(scale: 0.92)))
-                        .shadow(color: .black.opacity(0.08), radius: 12, y: 5).frame(height: 120)
-                    HStack(spacing: 10) {
-                        Text(card.company).font(.headline).lineLimit(2)
-                        Image(systemName: "chevron.down").font(.footnote.weight(.semibold))
-                            .foregroundStyle(.secondary)
-                    }.padding(.horizontal, 19).frame(minHeight: 52).walletGlass()
-                }.contentShape(Rectangle())
-            }.buttonStyle(.plain).accessibilityHint("브랜드 변경")
-                .padding(.horizontal, 20).padding(.top, 42)
+                }
+            }
+            .frame(minHeight: 76)
+            .transition(reduced ? .identity : .opacity.combined(with: .scale(scale: 0.96)))
+
+            Button {
+                focus = nil
+                browse = true
+            } label: {
+                Label(
+                    card.company.isEmpty ? "브랜드 선택" : "브랜드 변경",
+                    systemImage: card.company.isEmpty ? "magnifyingglass" : "arrow.triangle.2.circlepath"
+                )
+                .font(.body.weight(.semibold))
+                .padding(.horizontal, 21).padding(.vertical, 8).frame(minHeight: 50)
+                .contentShape(Capsule())
+            }.buttonStyle(.plain).walletGlass()
         }
-    }
-
-    private var searchBox: some View {
-        HStack(spacing: 10) {
-            BrandField(query: $query, focus: $brandedFocus, submit: choose)
-            GlassCircle(icon: "xmark", label: "취소") { endSearch() }
-        }.padding(.horizontal, 20)
-            .onAppear { brandedFocus = true }
-    }
-
-    private func startSearch() {
-        focus = nil
-        query = ""
-        withAnimation(movement) { editing = true }
-    }
-
-    private func endSearch() {
-        brandedFocus = false
-        editing = false
-    }
-
-    private func openGroups() {
-        focus = nil
-        route = []
-        browse = true
+        .padding(.top, 46)
+        .animation(movement, value: card.company)
     }
 
     private func choose(_ name: String) {
         card.company = name
         browse = false
         scanBrands = false
-        endSearch()
     }
 
     private var memberFields: some View {
@@ -259,45 +188,40 @@ struct ContentView: View {
                     }
                     Image(systemName: "chevron.right").font(.footnote.weight(.semibold))
                         .foregroundStyle(.tertiary)
-                }.frame(minHeight: 64).contentShape(Rectangle())
+                }.frame(minHeight: 65).contentShape(Rectangle())
             }.buttonStyle(.plain).accessibilityIdentifier("member.expiry")
         }.padding(.horizontal, 20)
             .background(
                 Color(uiColor: .secondarySystemGroupedBackground),
-                in: RoundedRectangle(cornerRadius: 27, style: .continuous)
+                in: RoundedRectangle(cornerRadius: 26, style: .continuous)
             )
-            .padding(.horizontal, 20)
     }
 
     private func field(_ title: String, _ entry: Entry, value: Binding<String>) -> some View {
-        let layout =
-            type.isAccessibilitySize
-            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 0))
-            : AnyLayout(HStackLayout(spacing: 10))
-        return layout {
+        VStack(alignment: .leading, spacing: 2) {
             if !value.wrappedValue.isEmpty || focus == entry {
-                Text(title).frame(minWidth: 72, alignment: .leading).accessibilityHidden(true)
+                Text(title).font(.caption).foregroundStyle(.secondary).accessibilityHidden(true)
             }
-            HStack(spacing: 5) {
-                TextField(
-                    title,
-                    text: Binding(
-                        get: {
-                            entry == .number && focus != .number
-                                ? card.formattedNumber : value.wrappedValue
-                        }, set: { value.wrappedValue = $0 }),
-                    prompt: Text(focus == entry ? "" : title).foregroundColor(Color(uiColor: .secondaryLabel))
-                )
-                .frame(minHeight: 44).labelsHidden().multilineTextAlignment(.leading).focused(
-                    $focus, equals: entry
-                )
-                .accessibilityIdentifier(entry == .number ? "member.number" : "member.name")
-                .autocorrectionDisabled().keyboardType(entry == .number ? .asciiCapable : .default)
-                .textInputAutocapitalization(entry == .number ? .never : .words)
-                .submitLabel(entry == .number ? .next : .done)
-                .onSubmit { focus = entry == .number ? .name : nil }
-            }
-        }.frame(minHeight: 64).contentShape(Rectangle()).onTapGesture { focus = entry }
+            TextField(
+                title,
+                text: Binding(
+                    get: {
+                        entry == .number && focus != .number
+                            ? card.formattedNumber : value.wrappedValue
+                    }, set: { value.wrappedValue = $0 }),
+                prompt: Text(focus == entry ? "" : title).foregroundColor(Color(uiColor: .secondaryLabel))
+            )
+            .multilineTextAlignment(.leading).focused(
+                $focus, equals: entry
+            )
+            .accessibilityIdentifier(entry == .number ? "member.number" : "member.name")
+            .autocorrectionDisabled().keyboardType(entry == .number ? .asciiCapable : .default)
+            .textInputAutocapitalization(entry == .number ? .never : .words)
+            .submitLabel(entry == .number ? .next : .done)
+            .onSubmit { focus = entry == .number ? .name : nil }
+        }
+        .padding(.vertical, 8)
+        .frame(minHeight: 65).contentShape(Rectangle()).onTapGesture { focus = entry }
     }
 }
 

@@ -6,41 +6,38 @@
 //
 
 import Foundation
-import ImageIO
 import Testing
 @testable import CardtoWallet
 
 struct BrandTests {
     @Test
-    func bundledCatalogHasUniqueBrandsAndReadableLogos() throws {
+    func bundledCatalogIncludesOnlyTextAndSearchMetadata() throws {
         let brands = Brand.all
         try #require(brands.count == 191)
         #expect(Set(brands.map(\.id)).count == brands.count)
         #expect(Set(brands.map(\.name)).count == brands.count)
         #expect(Set(brands.map(\.group)) == Set(Department.allCases))
 
-        let logos = Bundle.main.urls(forResourcesWithExtension: "png", subdirectory: "BrandLogos.bundle") ?? []
-        #expect(logos.count == brands.count)
-        for brand in brands {
-            let url = try #require(Bundle.main.url(
-                forResource: brand.id, withExtension: "png", subdirectory: "BrandLogos.bundle"
-            ), "Missing logo for \(brand.name)")
-            let source = try #require(CGImageSourceCreateWithURL(url as CFURL, nil))
-            #expect(CGImageSourceCreateImageAtIndex(source, 0, nil) != nil, "Unreadable logo for \(brand.name)")
-        }
+        #expect(Bundle.main.url(forResource: "BrandLogos", withExtension: "bundle") == nil)
+        let url = try #require(Bundle.main.url(forResource: "Brands", withExtension: "json"))
+        let rows = try JSONDecoder().decode([[String: String]].self, from: Data(contentsOf: url))
+        #expect(rows.allSatisfy { Set($0.keys) == ["id", "name", "aliases", "group"] })
     }
 
     @Test
-    func emptySearchPreservesCatalogOrderWithinEachDepartment() {
+    func emptySearchListsEachDepartmentInKoreanOrder() {
         let index = Brand.index
         let firstFive = Brand.all.prefix(5).map(\.id)
         #expect(index.suggestions(" \n ", scope: nil).map(\.id) == firstFive)
         #expect(index.matches("").map(\.id) == Brand.all.map(\.id))
         for department in Department.allCases {
             let expected = Brand.all.filter { $0.group == department }.map(\.id)
+            let results = index.suggestions("", scope: department)
             #expect(!expected.isEmpty)
-            #expect(index.suggestions("", scope: department).map(\.id) == expected)
+            #expect(results.map(\.id).sorted() == expected.sorted())
         }
+        let cafes = index.suggestions("", scope: .cafe).map(\.name)
+        #expect(cafes.prefix(3) == ["공차", "네스프레소", "더벤티"])
     }
 
     @Test(arguments: [
